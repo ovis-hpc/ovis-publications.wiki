@@ -10,8 +10,7 @@ A. Agelastos, B. Allan, J. Brandt, P. Cassella, J. Enos, J. Fullop, A. Gentile, 
 <!-- (Acceptance rate < 21% (82/394)) -->
 
 
-[_Lightweight Distributed Metric Service: A Scalable Infrastructure for Continuous Monitoring of Large Scale Computing Systems and Applications_](tutorials/v3/LDMSV3Tutorial_SAND20175153.pdf "Lightweight Distributed Metric Service: A Scalable Infrastructure for Continuous Monitoring of Large Scale Computing Systems and Applications")
-<!-- [_LDMS Version 3 Tutorial_](tutorials/v3/LDMSV3Tutorial_SAND20175153.pdf "LDMS Version 3 Tutorial"]-->
+[_LDMS Version 3 Tutorial_](tutorials/v3/LDMSV3Tutorial_SAND20175153.pdf "LDMS Version 3 Tutorial"]
  _and_ [_Demo Material_](tutorials/v3/LDMSV3_DemoMaterial.tar "Demo Material"]<br>
 J. Brandt, T. Tucker, A. Gentile, N. Naksinehaboon, and N. Taerat<br>
 Sandia National Laboratories, SAND2017-5153 O, May 2017. <br>
