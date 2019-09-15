@@ -101,7 +101,7 @@ O. Tuncer, E. Ates, Y. Zhang, A. Turk, J. Brandt, V. Leung, M.Egele, and A. Cosk
 
 _A Methodology for Characterizing the Correspondence Between Real and Proxy Applications_<br>
 O. Aaziz, J.M. Cook, J. Cook, T. Juedeman, D. Richards, and C. Vaughan<br>
-[IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](https://cluster18.github.io), Sep 2018. 
+[IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](https://cluster2018.github.io), Sep 2018. 
 
 
 [_Large-Scale System Monitoring Experiences and Recommendations_][papers/2018/HPCMASPA_Large-Scale_Monitoring_Experiences_Recommendations.pdf) -- _Invited Peer-Reviewed Submission_ &#x1F539; <br>
