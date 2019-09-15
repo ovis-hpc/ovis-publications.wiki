@@ -28,7 +28,7 @@ Volume 26, Numbers 3-4, 285-295, DOI: 10.1007/s00450-011-0155-3<br>
 
 [_New Systems, New Behaviors, New Patterns: Monitoring Insights from System Standup_](papers/2015/Hpcmaspa2015_NewSystems.pdf "New Systems, New Behaviors, New Patterns: Monitoring Insights from System Standup")<br>
 J. Brandt, A. Gentile, C. Martin, J. Repik, and N. Taerat<br>
-[Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2015/ "Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)") at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](http://www.cluster2015.org/ "IEEE Int'l. Conf. on Cluster Computing (CLUSTER)") Chicago, IL. Sept 2015.<br>
+[Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2015/ "Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)") at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](http://www.cluster2015.org/ "IEEE Int'l. Conf. on Cluster Computing (CLUSTER)") Chicago, IL. Sept 2015.
 
 
 ## Publications and Presentations 
@@ -39,21 +39,21 @@ NOTE: Publications prior to Sept 2011 refer to a different and now deprecated ar
 ### 2020
 _Measuring Congestion in High-Performance Datacenter Networks_<br>
 S. Jha, A. Gentile, J. Brandt, A. Patke, B. Lim, G. Bauer, M. Showerman, L. Kaplan, Z. Kalbarczyk, W. Kramer, and R. Iyer<br>
-at [The 17th USENIX Symposium on Networked Systems Design and Implementation (NSDI)](https://www.usenix.org/conference/nsdi20). Feb 2020. <br>
+at [The 17th USENIX Symposium on Networked Systems Design and Implementation (NSDI)](https://www.usenix.org/conference/nsdi20). Feb 2020. 
 
 ### 2019
 _Enabling Machine Learning-based HPC Performance Diagnostics in Production Environments_ -- _Panel Organizer_ &#x1F539; <br>
-SC19, Fri 11/22 8:30 AM Nov 2019<br>
+SC19, Fri 11/22 8:30 AM Nov 2019
 
 
-<I>A Study of Network Congestion in Two Supercomputing High-Speed Interconnects</I><br>
+_A Study of Network Congestion in Two Supercomputing High-Speed Interconnects_<br>
 S. Jha, A. Patke, J. Brandt, A. Gentile, M. Showerman, E. Roman, Z. Kalbarczyk, and R. Iyer<br>
-at 26th Symposium on High Performance Interconnects (HOTI), Aug 2019.<br>
+at [26th Symposium on High Performance Interconnects (HOTI)](http://www.hoti.org), Aug 2019.
 
 
-<I>HPAS: An HPC Performance Anomaly Suite for Reproducing Performance Variations</I><br>
+_HPAS: An HPC Performance Anomaly Suite for Reproducing Performance Variations_<br>
 E. Ates, Y. Zhang, B. Aksar, J. Brandt, V. J. Leung, M. Egele, and A. K. Coskun<br>
-at Int'l Conf. on Parallel Processing (ICPP). Aug 2019. <br>
+at [Int'l Conf. on Parallel Processing (ICPP)](https://www.hpcs.cs.tsukuba.ac.jp/icpp2019/). Aug 2019. 
 
 
 <I>Production Application Performance Data Streaming for System Monitoring</I><br>
