@@ -161,7 +161,7 @@ Programming Models and CoDesign Meeting, Albuquerque, NM. Feb 2018.
 ### 2017
 
 [_Systems Monitoring Data in Action_](https://sites.google.com/site/monitoringlargescalehpcsystems/special-events/sc17-bof) -- BoF Session Organizer &#x1F539; <br>
-SC17, 12:15pm-1:15 pm Thurs Nov 16 2017
+SC17, 12:15pm-1:15 pm Thurs Nov 16 2017.
 
 
 [_Holistic Measurement Driven System Assessment_](papers/2017/Hpcmaspa2017.pdf)<br>
@@ -206,7 +206,7 @@ SC16, Fri 18th Nov 2016 10:30-noon.
 
 
 [_Monitoring Large Scale HPC Systems: Understanding, Diagnosis and Attribution of Performance Variation and Issues_](https://sites.google.com/site/monitoringlargescalehpcsystems/special-events/sc16-bof) -- _BoF Session Organizer_ &#x1F539; <br>
-SC16, 5:15pm-7pm Wed Nov 16 2016
+SC16, 5:15pm-7pm Wed Nov 16 2016.
 
 
 _Discovery, Interpretation, and Communication of Meaningful Information in HPC Monitoring Data_<br>
@@ -214,7 +214,7 @@ _Discovery, Interpretation, and Communication of Meaningful Information in HPC M
 
 
 _Holistic Measurement Driven Resilience_<br>
-[Chaos Community Day]](http://chaos.community/)  Seattle, WA. Aug. 2016.
+[Chaos Community Day](http://chaos.community/)  Seattle, WA. Aug. 2016.
 
 
 <!--[http://www.sciencedirect.com/science/article/pii/S0167819116300394 -->
