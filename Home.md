@@ -42,7 +42,7 @@ S. Jha, A. Gentile, J. Brandt, A. Patke, B. Lim, G. Bauer, M. Showerman, L. Kapl
 at [The 17th USENIX Symposium on Networked Systems Design and Implementation (NSDI)](https://www.usenix.org/conference/nsdi20). Feb 2020. <br>
 
 ### 2019
-_Enabling Machine Learning-based HPC Performance Diagnostics in Production Environments_ -- _Panel Organizer_ (&#x1F537;)<br>
+_Enabling Machine Learning-based HPC Performance Diagnostics in Production Environments_ -- _Panel Organizer_ (&#x1F535;)<br>
 SC19, Fri 11/22 8:30 AM Nov 2019<br>
 
 
