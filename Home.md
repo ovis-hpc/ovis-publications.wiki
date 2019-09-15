@@ -196,7 +196,7 @@ M. Showerman, J. Brandt, and A. Gentile<br>
 
 _Contention and Congestion: Challenges and Approaches to Understanding Application Impact_<br>
 A. Gentile, J. Brandt, A. Agelastos, and J. Lamb, K. Ruggirello, and J. Stevenson<br>
-[_Minisymposium on Understanding Performance Variability due to Application-Data Center Interaction_] (http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=61301) (http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=61302)_ -- Minisymposium Organizer_ &#x1F539; <br>
+[_Minisymposium on Understanding Performance Variability due to Application-Data Center Interaction_] (http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=61301) (http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=61302) _ -- Minisymposium Organizer_ &#x1F539; <br>
 at the [SIAM Conf. on Computational Science and Engineering (CSE 17)](http://www.siam.org/meetings/cse17/), Feb 2017.<br>
 
 
