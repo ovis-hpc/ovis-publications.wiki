@@ -201,16 +201,16 @@ at the [SIAM Conf. on Computational Science and Engineering (CSE 17)](http://www
 
 
 ### 2016
-[_Data Analytics Support for HPC System Management_](http://sc16.supercomputing.org/presentation/?id=pan110&sess=sess187) _-- Panelist_ &#x1F539; <br>
+[_Data Analytics Support for HPC System Management_](http://sc16.supercomputing.org/presentation/?id=pan110&sess=sess187) -- _Panelist_ &#x1F539; <br>
 SC16, Fri 18th Nov 2016 10:30-noon.
 
 
-[_Monitoring Large Scale HPC Systems: Understanding, Diagnosis and Attribution of Performance Variation and Issues_](https://sites.google.com/site/monitoringlargescalehpcsystems/special-events/sc16-bof) _-- BoF Session Organizer_ &#x1F539; <br>
+[_Monitoring Large Scale HPC Systems: Understanding, Diagnosis and Attribution of Performance Variation and Issues_](https://sites.google.com/site/monitoringlargescalehpcsystems/special-events/sc16-bof) -- _BoF Session Organizer_ &#x1F539; <br>
 SC16, 5:15pm-7pm Wed Nov 16 2016
 
 
 _Discovery, Interpretation, and Communication of Meaningful Information in HPC Monitoring Data_<br>
-[University of Central Florida_](http://www.cecs.ucf.edu), Oct 2016.
+[University of Central Florida](http://www.cecs.ucf.edu), Oct 2016.
 
 
 _Holistic Measurement Driven Resilience_<br>
