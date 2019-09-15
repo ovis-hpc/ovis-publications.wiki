@@ -56,26 +56,26 @@ E. Ates, Y. Zhang, B. Aksar, J. Brandt, V. J. Leung, M. Egele, and A. K. Coskun<
 at [Int'l Conf. on Parallel Processing (ICPP)](https://www.hpcs.cs.tsukuba.ac.jp/icpp2019/). Aug 2019. 
 
 
-<I>Production Application Performance Data Streaming for System Monitoring</I><br>
+_Production Application Performance Data Streaming for System Monitoring_<br>
 R. Izadpanah, B. Allan, D. Dechev, and J. Brandt<br>
-ACM Transactions on Modeling and Performance Evaluation of Computing Systems (TOMPECS).  Vol 4 Issue 2, Jun 2019 doi: [https://doi.org/10.1145/3319498 10.1145/3319496]<br>
+ACM Transactions on Modeling and Performance Evaluation of Computing Systems (TOMPECS).  Vol 4 Issue 2, Jun 2019 doi: [https://doi.org/10.1145/3319498 10.1145/3319496](https://doi.org/10.1145/3319498 10.1145/3319496)
  
 
-<I>Exploring New Monitoring and Analysis Capabilities on Cray’s Software Preview System</I><br>
+_Exploring New Monitoring and Analysis Capabilities on Cray’s Software Preview System_<br>
 J. Brandt, C. Brown, S. Donoho, A. Gentile, J. Greenseid, W. Kramer, P. Langer, A. Rashid, K. Rehm, and M. Showerman<br>
-at Cray User Group (CUG) 2019.  May 2019.<br>
+at [Cray User Group (CUG) 2019](https://cug.org/cug-2019/). May 2019.
 
 
-<i>Extracting Actionable System-Application Performance Factors</i><br>
+_Extracting Actionable System-Application Performance Factors_<br>
 J. Brandt, A. Gentile, and J. Cook<br>
-Minisymposium on Modeling Resource Utilization and Contention in HPC System-Application Interactions <font color="green"><i> -- Minisymposium Organizer''</i></font><br>
-at the [http://www.siam.org/meetings/cse19/ SIAM Conf. on Computational Science and Engineering (CSE 19)], Feb-Mar 2019.<br>
+_Minisymposium on Modeling Resource Utilization and Contention in HPC System-Application Interactions -- Minisymposium Organizer_ &#x1F539;<br>
+at the [SIAM Conf. on Computational Science and Engineering (CSE 19)](http://www.siam.org/meetings/cse19/), Feb-Mar 2019.
 
 
-<i>[https://hmdsa.github.io/hmdsa/pages/resources/figs/ECP_Kramer_poster_fin.pdf Holistic Measurement Driven System Assessment (HMDSA)] -- poster </i><br>
+[_Holistic Measurement Driven System Assessment (HMDSA)_](https://hmdsa.github.io/hmdsa/pages/resources/figs/ECP_Kramer_poster_fin.pdf) -- _poster_ <br>
 Bill Kramer, Greg Bauer, Brett Bode, Mike Showerman, Jeremy Enos, Aaron Saxton, Saurabh Jha, Zbigniew Kalbarczyk, and Ravishankar Iyer (NCSA/UIUC) and James Brandt and Ann Gentile (SNL)<br>
-at [https://ecpannualmeeting.com 2019 Exascale Computing Project Annual Meeting], Jan 2019. <br>
-and [https://hmdsa.github.io/hmdsa/ HMDSA Project Website]<br>
+at [Exascale Computing Project Annual Meeting](https://ecpannualmeeting.com 2019), Jan 2019. <br>
+and [HMDSA Project Website]](https://hmdsa.github.io/hmdsa/)
 
 
 ###2018 
