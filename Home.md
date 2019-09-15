@@ -159,45 +159,44 @@ Programming Models and CoDesign Meeting, Albuquerque, NM. Feb 2018.<br>
 
 
 ### 2017
-<i>[https://sites.google.com/site/monitoringlargescalehpcsystems/special-events/sc17-bof Systems Monitoring Data in Action] -- BoF Session Organizer &#x1F539; </i><br>
-SC17, 12:15pm-1:15 pm Thurs Nov 16 2017<br>
+[_Systems Monitoring Data in Action_] (https://sites.google.com/site/monitoringlargescalehpcsystems/special-events/sc17-bof) _-- BoF Session Organizer_ &#x1F539; <br>
+SC17, 12:15pm-1:15 pm Thurs Nov 16 2017
 
 
-<i>[[Media:hpcmaspa2017.pdf| Holistic Measurement Driven System Assessment]]</i><br>
+[_Holistic Measurement Driven System Assessment_(papers/2017/hpcmaspa2017.pdf)<br>
 S. Jha, J. Brandt, A. Gentile, Z. Kalbarczyk, G. Bauer, J. Enos, M. Showerman, L. Kaplan, B. Bode, A. Greiner, A. Bonnie, M. Mason, R. Iyer, and W. Kramer<br>
-[https://sites.google.com/site/hpcmaspa2017 Workshop on Monitoring and Analysis of High Performance Computing Systems Plus Applications (HPCMASPA)]<br>
-at [https://cluster17.github.io/ IEEE Int'l. Conf. on Cluster Computing (CLUSTER)], Sept 2017. <br>
+[Workshop on Monitoring and Analysis of High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2017) at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](https://cluster17.github.io/), Sept 2017. 
 
 
-<i>[[Media:ISC_SNL_BU_MachineLearning.pdf| Diagnosing Performance Variations in HPC Applications Using Machine Learning]] -- Gauss Award Winner [http://isc-hpc.com/awards.html] &#x1F539; </i><br>
+[_Diagnosing Performance Variations in HPC Applications Using Machine Learning_](papers/2017/ISC_SNL_BU_MachineLearning.pdf) _-- [Gauss Award Winner](http://isc-hpc.com/awards.html) &#x1F539; <br>
 O. Tuncer, E. Ates, Y. Zhang, A. Turk, J. Brandt, V. J. Leung, M. Egele, and A. K. Coskun<br>
-[http://isc-hpc.com/isc-2017.html ISC High Performance 2017 (ISC)], Jun 2017.<br>
+[ISC High Performance 2017 (ISC)](http://isc-hpc.com/isc-2017.html), Jun 2017.
 
 
-<i>[[Media: LDMSV3Tutorial_SAND20175153.pdf| LDMS Version 3 Tutorial]] and [[Media: LDMSV3_DemoMaterial.tar| Demo Material]]</i><br>
+[_LDMS Version 3 Tutorial_](tutorials/v3/LDMSV3Tutorial_SAND20175153.pdf) and [_Demo Material_](tutorials/v3/LDMSV3_DemoMaterial.tar)<br>
 J. Brandt, T. Tucker, A. Gentile, N. Naksinehaboon, and N. Taerat<br>
-Sandia National Laboratories, SAND2017-5153 O, May 2017. <br>
+Sandia National Laboratories, SAND2017-5153 O, May 2017. 
 
 
-<i>[[Media:CUG_CieloFI.pdf|Understanding Fault Scenarios and Impacts Through Fault Injection Experiments in Cielo]]</i><br>
+[_Understanding Fault Scenarios and Impacts Through Fault Injection Experiments in Cielo_](papers/2017/CUG_CieloFI.pdf)<br>
 V. Formicola, S. Jha, F. Deng, D. Chen (UIUC), A. Bonnie, M. Mason (LANL), J. Brandt, A. Gentile (SNL), L. Kaplan, J. Repik (Cray), J, Enos, M. Showerman (NCSA), A. Greiner (NERSC), Z. Kalbarczyk, R. Iyer, and W. Kramer (UIUC)<br>
-[https://cug.org/CUG2017 Cray Users Group (CUG)], May 2017.<br>
+[Cray Users Group (CUG)](https://cug.org/CUG2017), May 2017.
 
 
-<i>[[Media:CUG_Tr2Mon.pdf|Runtime Collection and Analysis of System Metrics for Production Monitoring of Trinity Phase II ]]</i>[https://cug.org/proceedings/cug2017_proceedings/includes/files/pap126s2-file2.pdf (and slides)]<br>
+[_Runtime Collection and Analysis of System Metrics for Production Monitoring of Trinity Phase II_ ](papers/2017/CUG_Tr2Mon.pdf) [slides](https://cug.org/proceedings/cug2017_proceedings/includes/files/pap126s2-file2.pdf)<br>
 A. DeConinck, H. Nam, D. Morton, A. Bonnie, C. Lueninghoener (LANL), J. Brandt, A. Gentile, K. Pedretti, A. Agelastos, C. Vaughan, S. Hammond, B. Allan (SNL), M. Davis and J. Repik (Cray)<br>
-[https://cug.org/CUG2017 Cray Users Group (CUG)], May 2017.<br>
+[Cray Users Group (CUG)](https://cug.org/CUG2017), May 2017.
 
 
-<i>Holistic Systems Monitoring and Analysis -- BOF Session Organizer &#x1F539; </i><br>
+_Holistic Systems Monitoring and Analysis -- BOF Session Organizer_ &#x1F539; <br>
 M. Showerman, J. Brandt, and A. Gentile<br>
-[https://cug.org/CUG2017 Cray Users Group (CUG)], May 2017.<br>
+[Cray Users Group (CUG)](https://cug.org/CUG2017), May 2017.<br>
 
 
-<i>Contention and Congestion: Challenges and Approaches to Understanding Application Impact</i><br>
+_Contention and Congestion: Challenges and Approaches to Understanding Application Impact_<br>
 A. Gentile, J. Brandt, A. Agelastos, and J. Lamb, K. Ruggirello, and J. Stevenson<br>
-Minisymposium on Understanding Performance Variability due to Application-Data Center Interaction [http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=61301] [http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=61302]<i> -- Minisymposium Organizer''&#x1F539; </i><br>
-at the [http://www.siam.org/meetings/cse17/ SIAM Conf. on Computational Science and Engineering (CSE 17)], Feb 2017.<br>
+[_Minisymposium on Understanding Performance Variability due to Application-Data Center Interaction_] (http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=61301) (http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=61302)_ -- Minisymposium Organizer_ &#x1F539; <br>
+at the [SIAM Conf. on Computational Science and Engineering (CSE 17)](http://www.siam.org/meetings/cse17/), Feb 2017.<br>
 
 
 ###2016
