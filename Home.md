@@ -200,74 +200,74 @@ _Minisymposium on Understanding Performance Variability due to Application-Data 
 at the [SIAM Conf. on Computational Science and Engineering (CSE 17)](http://www.siam.org/meetings/cse17/), Feb 2017.<br>
 
 
-###2016
-<i>[http://sc16.supercomputing.org/presentation/?id=pan110&sess=sess187 Data Analytics Support for HPC System Management] -- Panelist &#x1F539; </i><br>
-SC16, Fri 18th Nov 2016 10:30-noon.<br>
+### 2016
+[_Data Analytics Support for HPC System Management_](http://sc16.supercomputing.org/presentation/?id=pan110&sess=sess187) _-- Panelist_ &#x1F539; <br>
+SC16, Fri 18th Nov 2016 10:30-noon.
 
 
-<i>[https://sites.google.com/site/monitoringlargescalehpcsystems/special-events/sc16-bof Monitoring Large Scale HPC Systems: Understanding, Diagnosis and Attribution of Performance Variation and Issues] -- BoF Session Organizer &#x1F539; </i><br>
-SC16, 5:15pm-7pm Wed Nov 16 2016<br>
+[_Monitoring Large Scale HPC Systems: Understanding, Diagnosis and Attribution of Performance Variation and Issues_](https://sites.google.com/site/monitoringlargescalehpcsystems/special-events/sc16-bof) _-- BoF Session Organizer_ &#x1F539; <br>
+SC16, 5:15pm-7pm Wed Nov 16 2016
 
 
-<i>Discovery, Interpretation, and Communication of Meaningful Information in HPC Monitoring Data</i><br>
-[http://www.cecs.ucf.edu Univ. of Central Florida], Oct 2016.<br>
+_Discovery, Interpretation, and Communication of Meaningful Information in HPC Monitoring Data_<br>
+[University of Central Florida_](http://www.cecs.ucf.edu), Oct 2016.
 
 
-Holistic Measurement Driven Resilience<br>
-[http://chaos.community/ Chaos Community Day] Seattle, WA. Aug. 2016<br>
+_Holistic Measurement Driven Resilience_<br>
+[Chaos Community Day]](http://chaos.community/)  Seattle, WA. Aug. 2016.
 
 
 <!--[http://www.sciencedirect.com/science/article/pii/S0167819116300394 -->
-<i>[http://dx.doi.org/10.1016/j.parco.2016.05.009 Continuous Whole-System Monitoring Toward Rapid Understanding of Production HPC Applications and Systems]</i><br>
+[_Continuous Whole-System Monitoring Toward Rapid Understanding of Production HPC Applications and Systems_](http://dx.doi.org/10.1016/j.parco.2016.05.009)<br>
 A. Agelastos, B. Allan, J. Brandt, A. Gentile, S. Lefantzi, S. Monk, J. Ogden, M. Rajan, and J. Stevenson<br>
-[http://www.journals.elsevier.com/parallel-computing Parallel Computing] (2016), Elsevier B. V., http://dx.doi.org/10.1016/j.parco.2016.05.009<br>
+[Parallel Computing]](http://www.journals.elsevier.com/parallel-computing) (2016), Elsevier B. V., http://dx.doi.org/10.1016/j.parco.2016.05.009<br>
 
 
-<i>[[Media:16_HPCMASPA_Experiences.pdf|Large-Scale Persistent Numerical Data Source Monitoring System Experiences]]</i><br>
+[_Large-Scale Persistent Numerical Data Source Monitoring System Experiences_](papers/2016/16_HPCMASPA_Experiences.pdf)<br>
 J. Brandt, A. Gentile, M. Showerman, J. Enos, J. Fullop, and G. Bauer<br>
-[https://sites.google.com/site/hpcmaspa2016/ Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA) ]<br>
-at [http://www.ipdps.org/ IEEE Int'l. Parallel and Distributed Processing Symposium (IPDPS)] Chicago, IL. May 2016.<br>
+[Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2016/)
+at [IEEE Int'l. Parallel and Distributed Processing Symposium (IPDPS)](http://www.ipdps.org/ ) Chicago, IL. May 2016.
 
 
-<i>Design and Implementation of a Scalable HPC Monitoring System</i><br>
+_Design and Implementation of a Scalable HPC Monitoring System_<br>
 S. Sanchez, A. Bonnie, G. Van Heule, C. Robinson, A. DeConinck, K. Kelly, Q. Snead, and J. Brandt<br>
-[https://sites.google.com/site/hpcmaspa2016/ Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA) ]<br>
-at [http://www.ipdps.org/ IEEE Int'l. Parallel and Distributed Processing Symposium (IPDPS)] Chicago, IL. May 2016.<br>
+[Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2016/] <br>
+at [IEEE Int'l. Parallel and Distributed Processing Symposium (IPDPS)](http://www.ipdps.org/)  Chicago, IL. May 2016.
 
 
-<i>[[Media:CUG2016_NetworkCounters.pdf|Network Performance Counter Monitoring and Analysis on the Cray XC Platform]]</i><br>
+[_Network Performance Counter Monitoring and Analysis on the Cray XC Platform_](papers/2016/CUG2016_NetworkCounters.pdf)<br>
 J. Brandt, E. Froese, A. Gentile, L. Kaplan, B. Allan, and E. Walsh<br>
-[https://cug.org/CUG2016 Cray Users Group (CUG)], May 2016.<br>
+[Cray Users Group (CUG)](https://cug.org/CUG2016), May 2016.
 
 
-<i>[[Media:CUG2016_MSR_FINAL.pdf|Dynamic Model Specific Register (MSR) Data Collection as a System Service]]</i><br>
+[_Dynamic Model Specific Register (MSR) Data Collection as a System Service_](papers/2016/CUG2016_MSR_FINAL.pdf)<br>
 G. H. Bauer, J. Brandt, A. Gentile, A. Kot, and M. Showerman<br>
-[https://cug.org/CUG2016 Cray Users Group (CUG)], May 2016.<br>
+[Cray Users Group (CUG)](https://cug.org/CUG2016), May 2016.
 
 
-<i>[https://ssl.linklings.net/conferences/cug/cug2016_program/views/includes/files/pap126s2-file1.pdf Design and Implementation of a Scalable HPC Monitoring System for Trinity]</i><br>
+[Design and Implementation of a Scalable HPC Monitoring System for Trinity]](https://ssl.linklings.net/conferences/cug/cug2016_program/views/includes/files/pap126s2-file1.pdf)<br>
 A. DeConinck, A. Bonnie, K. Kelly, S. Sanchez, C. Martin, and M. Mason (LANL),  J. Brandt, A. Gentile, B. Allan, and A. Agelastos (SNL), M. Davis and M. Berry (Cray)<br>
-[https://cug.org/CUG2016 Cray Users Group (CUG)], May 2016.<br>
+[Cray Users Group (CUG)](https://cug.org/CUG2016), May 2016.
 
 
-<i>[https://cug.org/proceedings/cug2016_proceedings/includes/files/bof112.pdf Addressing the Challenges of "Systems Monitoring" Data Flows] -- BOF Session Organizer &#x1F539; </i><br>
+[Addressing the Challenges of "Systems Monitoring" Data Flows](https://cug.org/proceedings/cug2016_proceedings/includes/files/bof112.pdf) _-- BOF Session Organizer_ &#x1F539; <br>
 M. Showerman, J. Brandt, and A. Gentile<br>
-[https://cug.org/CUG2016 Cray Users Group (CUG)], May 2016.<br>
+[Cray Users Group (CUG)](https://cug.org/CUG2016) , May 2016.
 
 
-<i>Smart HPC Centers: Data, Analysis, Feedback, and Response</i><br>
+_Smart HPC Centers: Data, Analysis, Feedback, and Response_<br>
 J. Brandt, A. Gentile, C. Martin, B. Allan, and K. Devine<br>
-Minisymposium on Improving Performance, Throughput, and Efficiency of HPC Centers through Full System Data Analytics [http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=22167][http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=22168] <i> -- Minisymposium Organizer &#x1F539; ''</I> <br>
-at the [http://www.siam.org/meetings/pp16/ SIAM Conf. on Parallel Processing for Scientific Computing (PP 16)], Paris, France. Apr 2016.<br>
+[_Minisymposium on Improving Performance, Throughput, and Efficiency of HPC Centers through Full System Data Analytics_] (http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=22167) <!--[http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=22168]--> _-- Minisymposium Organizer_ &#x1F539; <br>
+at the [SIAM Conf. on Parallel Processing for Scientific Computing (PP 16)](http://www.siam.org/meetings/pp16/), Paris, France. Apr 2016.
 
 
-<i>Monitoring High Speed Network Fabrics: Experiences and Needs</i><br>
+_Monitoring High Speed Network Fabrics: Experiences and Needs_<br>
 J. Brandt, A. Gentile, B. Allan, S. Lefantzi, and M. Aguilar<br>
-at [https://www.openfabrics.org/index.php/2016-ofa-workshop.html Open Fabrics Alliance Workshop], Monterey, CA. Apr 2016<br>
+at [Open Fabrics Alliance Workshop](https://www.openfabrics.org/index.php/2016-ofa-workshop.html) , Monterey, CA. Apr 2016.
 
 
-<i>Monitoring Large Scale HPC Platforms: Issues, Approaches, and Experiences</i><br>
-[http://www.cecs.ucf.edu Univ. of Central Florida], Jan 2016.<br>
+_Monitoring Large Scale HPC Platforms: Issues, Approaches, and Experiences_<br>
+[Univ. of Central Florida](http://www.cecs.ucf.edu), Jan 2016.
 
 ###2015
 
