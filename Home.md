@@ -75,7 +75,7 @@ at the [SIAM Conf. on Computational Science and Engineering (CSE 19)](http://www
 [_Holistic Measurement Driven System Assessment (HMDSA)_](https://hmdsa.github.io/hmdsa/pages/resources/figs/ECP_Kramer_poster_fin.pdf) -- _poster_ <br>
 Bill Kramer, Greg Bauer, Brett Bode, Mike Showerman, Jeremy Enos, Aaron Saxton, Saurabh Jha, Zbigniew Kalbarczyk, and Ravishankar Iyer (NCSA/UIUC) and James Brandt and Ann Gentile (SNL)<br>
 at [Exascale Computing Project Annual Meeting](https://ecpannualmeeting.com 2019), Jan 2019. <br>
-and [HMDSA Project Website]](https://hmdsa.github.io/hmdsa/)
+and [HMDSA Project Website](https://hmdsa.github.io/hmdsa/)
 
 
 ###2018 
