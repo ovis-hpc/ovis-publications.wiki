@@ -184,7 +184,7 @@ V. Formicola, S. Jha, F. Deng, D. Chen (UIUC), A. Bonnie, M. Mason (LANL), J. Br
 [Cray Users Group (CUG)](https://cug.org/CUG2017), May 2017.
 
 
-[_Runtime Collection and Analysis of System Metrics for Production Monitoring of Trinity Phase II_ ](papers/2017/CUG_Tr2Mon.pdf) [slides](https://cug.org/proceedings/cug2017_proceedings/includes/files/pap126s2-file2.pdf)<br>
+[_Runtime Collection and Analysis of System Metrics for Production Monitoring of Trinity Phase II_ ](papers/2017/CUG_Tr2Mon.pdf) [(and slides)](https://cug.org/proceedings/cug2017_proceedings/includes/files/pap126s2-file2.pdf)<br>
 A. DeConinck, H. Nam, D. Morton, A. Bonnie, C. Lueninghoener (LANL), J. Brandt, A. Gentile, K. Pedretti, A. Agelastos, C. Vaughan, S. Hammond, B. Allan (SNL), M. Davis and J. Repik (Cray)<br>
 [Cray Users Group (CUG)](https://cug.org/CUG2017), May 2017.
 
