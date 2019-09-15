@@ -164,7 +164,7 @@ Programming Models and CoDesign Meeting, Albuquerque, NM. Feb 2018.
 SC17, 12:15pm-1:15 pm Thurs Nov 16 2017
 
 
-[_Holistic Measurement Driven System Assessment_](papers/2017/hpcmaspa2017.pdf)<br>
+[_Holistic Measurement Driven System Assessment_](papers/2017/Hpcmaspa2017.pdf)<br>
 S. Jha, J. Brandt, A. Gentile, Z. Kalbarczyk, G. Bauer, J. Enos, M. Showerman, L. Kaplan, B. Bode, A. Greiner, A. Bonnie, M. Mason, R. Iyer, and W. Kramer<br>
 [Workshop on Monitoring and Analysis of High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2017) at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](https://cluster17.github.io/), Sept 2017. 
 
