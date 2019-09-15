@@ -96,67 +96,65 @@ K. Lamar, R. Izadpanah, J. Brandt, and D. Dechev<br>
 
 [_Online Diagnosis of Performance Variation in HPC Systems Using Machine Learning_](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8466019&isnumber=4359390)<br>
 O. Tuncer, E. Ates, Y. Zhang, A. Turk, J. Brandt, V. Leung, M.Egele, and A. Coskun<br>
-[IEEE Transactions on Parallel and Distributed Systems](https://www.computer.org/web/tpds;jsessionid=0e490a0a56a06c5fe039a6ce1d19) doi: [10.1109/TPDS.2018.2870403](https://doi.org/10.1109/TPDS.2018.2870403) (Sep 2018). 
+[IEEE Transactions on Parallel and Distributed Systems](https://www.computer.org/web/tpds;jsessionid=0e490a0a56a06c5fe039a6ce1d19) doi: [10.1109/TPDS.2018.2870403](https://doi.org/10.1109/TPDS.2018.2870403), Sep 2018. 
 
 
-<i>A Methodology for Characterizing the Correspondence Between Real and Proxy Applications</i><br>
+_A Methodology for Characterizing the Correspondence Between Real and Proxy Applications_<br>
 O. Aaziz, J.M. Cook, J. Cook, T. Juedeman, D. Richards, and C. Vaughan<br>
-[https://cluster18.github.io/ IEEE Int'l. Conf. on Cluster Computing (CLUSTER)], Sep 2018. <br>
+[IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](https://cluster18.github.io/), Sep 2018. 
 
 
-<i>[[Media:HPCMASPA_Large-Scale_Monitoring_Experiences_Recommendations.pdf| Large-Scale System Monitoring Experiences and Recommendations]] -- Invited Peer-Reviewed Submission &#x1F539; </i><br>
+[_Large-Scale System Monitoring Experiences and Recommendations_][papers/2018/HPCMASPA_Large-Scale_Monitoring_Experiences_Recommendations.pdf) -- _Invited Peer-Reviewed Submission_ &#x1F539; <br>
 V. Ahlgren, S. Andersson, J. Brandt, N. P. Cardo, S. Chunduri, J. Enos, P. Fields, A. Gentile, R. Gerber, M. Gienger, J. Greenseid, A. Greiner, B. Hadri, Y. (Helen) He, D. Hoppe, U. Kaila, K. Kelly, M. Klein, A. Kristiansen, S. Leak, M. Mason, K. Pedretti, J-G. Piccinali, J. Repik, J. Rogers, S. Salminen, M. Showerman, C. Whitney, and J. Williams (Authors representing ALCF, CSC, CSCS, HLRS, KAUST, LANL, NCSA, NERSC, ORNL, SNL, and Cray)<br>
-[https://sites.google.com/site/hpcmaspa2018 Workshop on Monitoring and Analysis of High Performance Computing Systems Plus Applications (HPCMASPA)]<br>
-at [https://cluster18.github.io/ IEEE Int'l. Conf. on Cluster Computing (CLUSTER)], Sep 2018. <br>
+[Workshop on Monitoring and Analysis of High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2018)
+at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)}(https://cluster18.github.io/), Sep 2018. 
 
 
-<i>Characterizing Supercomputer Traffic Networks Through Link-Level Analysis</i><br>
+_Characterizing Supercomputer Traffic Networks Through Link-Level Analysis_<br>
 S. Jha, J. Brandt, A. Gentile, Z. Kalbarczyk, and R. Iyer<br>
-[https://sites.google.com/site/hpcmaspa2018 Workshop on Monitoring and Analysis of High Performance Computing Systems Plus Applications (HPCMASPA)]<br>
-at [https://cluster18.github.io/ IEEE Int'l. Conf. on Cluster Computing (CLUSTER)], Sep 2018. <br>
+[Workshop on Monitoring and Analysis of High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2018) <br> at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](https://cluster18.github.io/), Sep 2018. <br>
 
 
-<i>Modeling Expected Application Runtime for Characterizing and Assessing Job Performance</i><br>
+_Modeling Expected Application Runtime for Characterizing and Assessing Job Performance_<br>
 O. Aaziz, J. Cook, and M. Tanash<br>
-[https://sites.google.com/site/hpcmaspa2018 Workshop on Monitoring and Analysis of High Performance Computing Systems Plus Applications (HPCMASPA)]<br>
-at [https://cluster18.github.io/ IEEE Int'l. Conf. on Cluster Computing (CLUSTER)], Sep 2018. <br>
+[Workshop on Monitoring and Analysis of High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2018) at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](https://cluster18.github.io/), Sep 2018. <br>
 
 
-<i>Taxonomist: Application Detection through Rich Monitoring Data -- Best Artifact Award &#x1F539;</i><br>
+_Taxonomist: Application Detection through Rich Monitoring Data -- Best Artifact Award_ &#x1F539;<br>
 E. Ates, O. Tuncer, A. Turk, V. J. Leung, J. Brandt, M. Egele and A. K. Coskun<br>
-[https://europar2018.org 24th Int'l European Conference on Parallel and Distributed Computing (Euro-Par)], Turin, Italy, Aug 2018.<br>
-[https://doi.org/10.6084/m9.figshare.6384248 Artifact]
+[24th Int'l European Conference on Parallel and Distributed Computing (Euro-Par)](https://europar2018.org), Turin, Italy, Aug 2018.<br>
+[Artifact](https://doi.org/10.6084/m9.figshare.6384248)
 
 
-<i>Integrating Low-latency Analysis into HPC System Monitoring</i><br>
+_Integrating Low-latency Analysis into HPC System Monitoring_<br>
 R. Izadpanah, N. Naksinehaboon, J. Brandt, A. Gentile, and D. Dechev<br>
-[http://oaciss.uoregon.edu/icpp18/index.php 47th Int'l Conference on Parallel Processing (ICPP)], Eugene, OR, Aug 2018. <br>
+[47th Int'l Conference on Parallel Processing (ICPP)](http://oaciss.uoregon.edu/icpp18/index.php), Eugene, OR, Aug 2018.
 
 
 <!-- <i>[[Media:MultiSiteCUG2018.pdf| Cray System Monitoring: Successes, Requirements, Priorities]]</i><br> -->
-<i>[https://cug.org/proceedings/cug2018_proceedings/includes/files/pap113s2-file1.pdf Cray System Monitoring: Successes, Requirements, Priorities]</i><br> 
+[_Cray System Monitoring: Successes, Requirements, Priorities_](https://cug.org/proceedings/cug2018_proceedings/includes/files/pap113s2-file1.pdf)<br> 
 V. Ahlgren, S. Andersson, J. Brandt, N. P. Cardo, S. Chunduri, J. Enos, P. Fields, A. Gentile, R. Gerber, J. Greenseid, A. Greiner, B. Hadri, Y. He, D. Hoppe, U. Kaila, K. Kelly, M. Klein,
 A. Kristiansen, S. Leak, M. Mason, K. Pedretti, J-G. Piccinali, J. Repik, J. Rogers, S. Salminen, M. Showerman, C. Whitney, and J. Williams.
 (Authors representing ALCF, CSC, CSCS, HLRS, KAUST, LANL, NCSA, NERSC, ORNL, SNL, and Cray)<br>
-[https://cug.org/CUG2018 Cray Users Group (CUG)], Stockholm, Sweden. May 2018.<br>
+[Cray Users Group (CUG)](https://cug.org/CUG2018), Stockholm, Sweden. May 2018.
 
 
-<i>[[Media:SupportingFA_CUG2018.pdf| Supporting Failure Analysis with Discoverable, Annotated Log Datasets]]</i><br>
+[_Supporting Failure Analysis with Discoverable, Annotated Log Datasets_](SupportingFA_CUG2018.pdf)<br>
 S. Leak, A. Greiner, A. Gentile, and J. Brandt<br>
-[https://cug.org/CUG2018 Cray Users Group (CUG)], Stockholm, Sweden. May 2018.<br>
+[Cray Users Group (CUG)](https://cug.org/CUG2018), Stockholm, Sweden. May 2018.
 
 
-<i>Automated Analysis and Effective Feedback -- BOF Session Organizer &#x1F539; </i><br>
+_Automated Analysis and Effective Feedback -- BOF Session Organizer_ &#x1F539; <br>
 M. Showerman, J. Brandt, and A. Gentile<br>
-[https://cug.org/CUG2018 Cray Users Group (CUG)], May 2018.<br>
+[Cray Users Group (CUG)](https://cug.org/CUG2018), May 2018.
 
 
-<i>[[Media:CODA18_Poster.pdf| Runtime HPC System and Application Performance Assessment and Diagnostics]]</i><br>
+[Runtime HPC System and Application Performance Assessment and Diagnostics](CODA18_Poster.pdf)<br>
 J. Brandt, A. Gentile, Jon Cook, B. Allan, Jeanine Cook, O. Aaziz, T. Tucker, N. Naksinehaboon, N. Taerat, E. Ates, O. Tuncer, M. Egele, A. Turk, and A. Coskun<br>
-[http://www.cvent.com/events/coda-2018-conference-on-data-analysis-2018/event-summary-3e85bd2488b946d59cf84337876019e7.aspx Conference on Data Analysis (CODA)], Sante Fe, NM, March 2018. <br>
+[Conference on Data Analysis (CODA)](http://www.cvent.com/events/coda-2018-conference-on-data-analysis-2018/event-summary-3e85bd2488b946d59cf84337876019e7.aspx), Sante Fe, NM, March 2018.
 
 
-<i>Continuous Performance Tracking for Kokkos using LDMS</i><br>
+_Continuous Performance Tracking for Kokkos using LDMS_<br>
 J. Brandt, S. Hammond, T. Tucker, A. Gentile, and J. Cook<br>
 Programming Models and CoDesign Meeting, Albuquerque, NM. Feb 2018.<br>
 
