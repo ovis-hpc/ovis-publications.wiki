@@ -58,7 +58,7 @@ at [Int'l Conf. on Parallel Processing (ICPP)](https://www.hpcs.cs.tsukuba.ac.jp
 
 _Production Application Performance Data Streaming for System Monitoring_<br>
 R. Izadpanah, B. Allan, D. Dechev, and J. Brandt<br>
-ACM Transactions on Modeling and Performance Evaluation of Computing Systems (TOMPECS).  Vol 4 Issue 2, Jun 2019 doi:[10.1145/3319498 10.1145/3319496](https://doi.org/10.1145/3319498)
+ACM Transactions on Modeling and Performance Evaluation of Computing Systems (TOMPECS).  Vol 4 Issue 2, Jun 2019 doi:[10.1145/3319498](https://doi.org/10.1145/3319498)
  
 
 _Exploring New Monitoring and Analysis Capabilities on Cray’s Software Preview System_<br>
@@ -96,7 +96,7 @@ K. Lamar, R. Izadpanah, J. Brandt, and D. Dechev<br>
 
 [_Online Diagnosis of Performance Variation in HPC Systems Using Machine Learning_](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8466019&isnumber=4359390)<br>
 O. Tuncer, E. Ates, Y. Zhang, A. Turk, J. Brandt, V. Leung, M.Egele, and A. Coskun<br>
-[IEEE Transactions on Parallel and Distributed Systems](https://www.computer.org/web/tpds;jsessionid=0e490a0a56a06c5fe039a6ce1d19) doi: [10.1109/TPDS.2018.2870403](10.1109/TPDS.2018.2870403) (Sep 2018). 
+[IEEE Transactions on Parallel and Distributed Systems](https://www.computer.org/web/tpds;jsessionid=0e490a0a56a06c5fe039a6ce1d19) doi: [10.1109/TPDS.2018.2870403](https://doi.org/10.1109/TPDS.2018.2870403) (Sep 2018). 
 
 
 <i>A Methodology for Characterizing the Correspondence Between Real and Proxy Applications</i><br>
