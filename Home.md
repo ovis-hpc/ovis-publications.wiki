@@ -78,25 +78,25 @@ at [Exascale Computing Project Annual Meeting 2019](https://ecpannualmeeting.com
 and [HMDSA Project Website](https://hmdsa.github.io/hmdsa/)
 
 
-###2018 
+### 2018 
 
 _Platform Independent Run Time HPC Monitoring, Analysis, and Feedback at Any-Scale -- Featured Presentation at DOE Booth_ &#x1F539; <br>
 J. Brandt <br>
-SC18, Nov 2018. <br>
+SC18, Nov 2018. 
 
 
-<i>[https://sites.google.com/site/monitoringlargescalehpcsystems/ Monitoring Large-Scale HPC Systems: Extracting and Presenting Meaningful System and Application Insights]-- BoF Session Organizer &#x1F539; <br>
-[https://sc18.supercomputing.org/presentation/?id=bof219&sess=sess452 SC18, Nov 2018]. <br>
+[_Monitoring Large-Scale HPC Systems: Extracting and Presenting Meaningful System and Application Insights_](https://sites.google.com/site/monitoringlargescalehpcsystems/) -- BoF Session Organizer &#x1F539; <br>
+[SC18](https://sc18.supercomputing.org/presentation/?id=bof219&sess=sess452), Nov 2018]. 
 
 
-<I>An Efficient Latch-free Database Index Based on Multi-dimensional Lists</i><br>
+_An Efficient Latch-free Database Index Based on Multi-dimensional Lists_<br>
 K. Lamar, R. Izadpanah, J. Brandt, and D. Dechev<br>
 2018 IEEE 37th International Performance Computing and Communications Conference (IPCCC). Nov 2018.<br>
 
 
-<i>[http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8466019&isnumber=4359390| Online Diagnosis of Performance Variation in HPC Systems Using Machine Learning]</i><br>
+[_Online Diagnosis of Performance Variation in HPC Systems Using Machine Learning_](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8466019&isnumber=4359390)<br>
 O. Tuncer, E. Ates, Y. Zhang, A. Turk, J. Brandt, V. Leung, M.Egele, and A. Coskun<br>
-[https://www.computer.org/web/tpds;jsessionid=0e490a0a56a06c5fe039a6ce1d19| IEEE Transactions on Parallel and Distributed Systems] (Sep 2018) doi: 10.1109/TPDS.2018.2870403
+[IEEE Transactions on Parallel and Distributed Systems](https://www.computer.org/web/tpds;jsessionid=0e490a0a56a06c5fe039a6ce1d19) doi: [10.1109/TPDS.2018.2870403](10.1109/TPDS.2018.2870403) (Sep 2018). 
 
 
 <i>A Methodology for Characterizing the Correspondence Between Real and Proxy Applications</i><br>
