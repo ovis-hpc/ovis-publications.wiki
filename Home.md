@@ -1,8 +1,9 @@
 
 ## Quick Docs 
 
-**For an overview of the LDMS architecture and data, see:**<br>
-<br>
+**For an overview of the LDMS architecture and data, see:**
+
+
 [_Lightweight Distributed Metric Service: A Scalable Infrastructure for Continuous Monitoring of Large Scale Computing Systems and Applications_](papers/2014/SC14_Final.pdf "Lightweight Distributed Metric Service: A Scalable Infrastructure for Continuous Monitoring of Large Scale Computing Systems and Applications")<br>
 A. Agelastos, B. Allan, J. Brandt, P. Cassella, J. Enos, J. Fullop, A. Gentile, S. Monk, N. Naksinehaboon, J. Ogden, M. Rajan, M. Showerman, J. Stevenson, N. Taerat, and T. Tucker<br>
 [IEEE/ACM Int'l. Conf. for High Performance Storage, Networking, and Analysis (SC14)](http://sc14.supercomputing.org) New Orleans, LA. Nov 2014.
