@@ -131,7 +131,7 @@ R. Izadpanah, N. Naksinehaboon, J. Brandt, A. Gentile, and D. Dechev<br>
 
 
 <!-- <i>[[Media:MultiSiteCUG2018.pdf| Cray System Monitoring: Successes, Requirements, Priorities]]</i><br> -->
-[_Cray System Monitoring: Successes, Requirements, Priorities_](https://cug.org/proceedings/cug2018_proceedings/includes/files/pap113s2-file1.pdf)<br> 
+[_Cray System Monitoring: Successes, Requirements, Priorities_](papers/2018/pap113s2-file1.pdf)<br> 
 V. Ahlgren, S. Andersson, J. Brandt, N. P. Cardo, S. Chunduri, J. Enos, P. Fields, A. Gentile, R. Gerber, J. Greenseid, A. Greiner, B. Hadri, Y. He, D. Hoppe, U. Kaila, K. Kelly, M. Klein,
 A. Kristiansen, S. Leak, M. Mason, K. Pedretti, J-G. Piccinali, J. Repik, J. Rogers, S. Salminen, M. Showerman, C. Whitney, and J. Williams.
 (Authors representing ALCF, CSC, CSCS, HLRS, KAUST, LANL, NCSA, NERSC, ORNL, SNL, and Cray)<br>
