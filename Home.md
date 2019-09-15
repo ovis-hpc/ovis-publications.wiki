@@ -58,7 +58,7 @@ at [Int'l Conf. on Parallel Processing (ICPP)](https://www.hpcs.cs.tsukuba.ac.jp
 
 _Production Application Performance Data Streaming for System Monitoring_<br>
 R. Izadpanah, B. Allan, D. Dechev, and J. Brandt<br>
-ACM Transactions on Modeling and Performance Evaluation of Computing Systems (TOMPECS).  Vol 4 Issue 2, Jun 2019 doi:["https://doi.org/10.1145/3319498 10.1145/3319496"](https://doi.org/10.1145/3319498 10.1145/3319496)
+ACM Transactions on Modeling and Performance Evaluation of Computing Systems (TOMPECS).  Vol 4 Issue 2, Jun 2019 doi:[10.1145/3319498 10.1145/3319496](https://doi.org/10.1145/3319498)
  
 
 _Exploring New Monitoring and Analysis Capabilities on Cray’s Software Preview System_<br>
