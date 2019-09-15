@@ -37,9 +37,9 @@ NOTE: Publications prior to Sept 2011 refer to a different and now deprecated ar
 
 
 ### 2020
-<I>Measuring Congestion in High-Performance Datacenter Networks</I><br>
+[_Measuring Congestion in High-Performance Datacenter Networks_]<br>
 S. Jha, A. Gentile, J. Brandt, A. Patke, B. Lim, G. Bauer, M. Showerman, L. Kaplan, Z. Kalbarczyk, W. Kramer, and R. Iyer<br>
-at The 17th USENIX Symposium on Networked Systems Design and Implementation (NSDI). Feb 2020. <br>
+at [The 17th USENIX Symposium on Networked Systems Design and Implementation (NSDI)](https://www.usenix.org/conference/nsdi20). Feb 2020. <br>
 
 ### 2019
 <I>Enabling Machine Learning-based HPC Performance Diagnostics in Production Environments --<font color="green">Panel Organizer</font></i><br>
