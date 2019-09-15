@@ -155,12 +155,12 @@ J. Brandt, A. Gentile, Jon Cook, B. Allan, Jeanine Cook, O. Aaziz, T. Tucker, N.
 
 _Continuous Performance Tracking for Kokkos using LDMS_<br>
 J. Brandt, S. Hammond, T. Tucker, A. Gentile, and J. Cook<br>
-Programming Models and CoDesign Meeting, Albuquerque, NM. Feb 2018.<br>
+Programming Models and CoDesign Meeting, Albuquerque, NM. Feb 2018.
 
 
 ### 2017
 
-[_Systems Monitoring Data in Action_] (https://sites.google.com/site/monitoringlargescalehpcsystems/special-events/sc17-bof) _-- BoF Session Organizer_ &#x1F539; <br>
+[_Systems Monitoring Data in Action_] (https://sites.google.com/site/monitoringlargescalehpcsystems/special-events/sc17-bof) -- BoF Session Organizer &#x1F539; <br>
 SC17, 12:15pm-1:15 pm Thurs Nov 16 2017
 
 
