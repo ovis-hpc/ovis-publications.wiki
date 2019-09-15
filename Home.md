@@ -23,7 +23,7 @@ Sandia National Laboratories, SAND2017-5153 O, May 2017. <br>
 N. Taerat, J. Brandt, A. Gentile, M. Wong, and [C. Leangsuksun](http://www2.latech.edu/~box/ "C. Leangsuksun")<br>
 In: Computer Science - Research and Development<br>
 Volume 26, Numbers 3-4, 285-295, DOI: 10.1007/s00450-011-0155-3<br>
-[Int'l. Supercomputing Conference (ISC)}(http://www.supercomp.de/isc11/ "Int'l. Supercomputing Conference (ISC)"). Hamburg, Germany. June 2011.
+[Int'l. Supercomputing Conference (ISC)](http://www.supercomp.de/isc11/ "Int'l. Supercomputing Conference (ISC)"). Hamburg, Germany. June 2011.
 
 
 <I>[_New Systems, New Behaviors, New Patterns: Monitoring Insights from System Standup_](papers/2015/hpcmaspa2015_NewSystems.pdf "New Systems, New Behaviors, New Patterns: Monitoring Insights from System Standup")<br>
