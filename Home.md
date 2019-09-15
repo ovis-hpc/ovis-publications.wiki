@@ -111,7 +111,7 @@ V. Ahlgren, S. Andersson, J. Brandt, N. P. Cardo, S. Chunduri, J. Enos, P. Field
 
 _Characterizing Supercomputer Traffic Networks Through Link-Level Analysis_<br>
 S. Jha, J. Brandt, A. Gentile, Z. Kalbarczyk, and R. Iyer<br>
-[Workshop on Monitoring and Analysis of High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2018) <br> at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](https://cluster18.github.io/), Sep 2018. <br>
+[Workshop on Monitoring and Analysis of High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2018) at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](https://cluster18.github.io/), Sep 2018. <br>
 
 
 _Modeling Expected Application Runtime for Characterizing and Assessing Job Performance_<br>
