@@ -107,7 +107,7 @@ O. Aaziz, J.M. Cook, J. Cook, T. Juedeman, D. Richards, and C. Vaughan<br>
 [_Large-Scale System Monitoring Experiences and Recommendations_](papers/2018/HPCMASPA_Large-Scale_Monitoring_Experiences_Recommendations.pdf) -- _Invited Peer-Reviewed Submission_ &#x1F539; <br>
 V. Ahlgren, S. Andersson, J. Brandt, N. P. Cardo, S. Chunduri, J. Enos, P. Fields, A. Gentile, R. Gerber, M. Gienger, J. Greenseid, A. Greiner, B. Hadri, Y. (Helen) He, D. Hoppe, U. Kaila, K. Kelly, M. Klein, A. Kristiansen, S. Leak, M. Mason, K. Pedretti, J-G. Piccinali, J. Repik, J. Rogers, S. Salminen, M. Showerman, C. Whitney, and J. Williams (Authors representing ALCF, CSC, CSCS, HLRS, KAUST, LANL, NCSA, NERSC, ORNL, SNL, and Cray)<br>
 [Workshop on Monitoring and Analysis of High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2018)
-at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)}(https://cluster18.github.io/), Sep 2018. 
+at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](https://cluster2018.github.io/), Sep 2018. 
 
 
 _Characterizing Supercomputer Traffic Networks Through Link-Level Analysis_<br>
