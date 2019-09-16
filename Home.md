@@ -362,40 +362,41 @@ M. Showerman, J. Enos, J. Fullop ([http://www.ncsa.illinois.edu/ NCSA]), P. Cass
 _Large Scale HPC Monitoring_<br>
 [New Mexico State University](http://research.nmsu.edu/areas/computer/), Las Cruses, NM. April 2014.
 
-###2013
 
+### 2013
 
-<i> [https://cug.org/proceedings/cug2013_proceedings/includes/files/pap167.pdf High Fidelity Data Collection and Transport Service Applied to the Cray XE6/XK6] </i><br>
+[_High Fidelity Data Collection and Transport Service Applied to the Cray XE6/XK6_](https://cug.org/proceedings/cug2013_proceedings/includes/files/pap167.pdf)<br>
 J. Brandt, T. Tucker, A. Gentile, D. Thompson, V. Kuhns, and J. Repik <br>
-[https://ssl.linklings.net/conferences/cug/cug2013_program/views/at_a_glance.html Cray User's Group (CUG)], Napa Valley, CA. May 2013.<br>
+[Cray User's Group (CUG)]](https://ssl.linklings.net/conferences/cug/cug2013_program/views/at_a_glance.html), Napa Valley, CA. May 2013.
 
 
-###2012
-<i>[http://www.cs.iit.edu/~zlan/publications/DSN12.pdf Filtering Log Data: Finding Needles in the Haystack]</i><br>
-L. Yu, Z. Zheng, [http://www.cs.iit.edu/~zlan/ Z. Lan], T. Jones, J. Brandt, and A. Gentile<br>
-[http://2012.dsn.org 42nd Annual IEEE/IFIP Int'l. Conf. on Dependable Systems and Networks (DSN)]. Boston, MA June 2012.<br>
+### 2012
+[_Filtering Log Data: Finding Needles in the Haystack_](http://www.cs.iit.edu/~zlan/publications/DSN12.pdf)<br> 
+L. Yu, Z. Zheng, [Z. Lan])(http://www.cs.iit.edu/~zlan/), T. Jones, J. Brandt, and A. Gentile<br>
+[42nd Annual IEEE/IFIP Int'l. Conf. on Dependable Systems and Networks (DSN)](http://2012.dsn.org), Boston, MA June 2012.
 
 
-<i>Report of Experiments and Evidence for ASC L2 Milestone 4467 - Demonstration of a Legacy Application's Path to Exascale</i><br>
+_Report of Experiments and Evidence for ASC L2 Milestone 4467 - Demonstration of a Legacy Application's Path to Exascale_<br>
 B. Barrett, R. Barrett, J. Brandt, R. Brightwell, M. Curry, N. Fabian, K. Ferreira, A. Gentile, S. Hemmert, S. Kelly, R. Klundt, J. Laros, V. Leung, M. Levenhagen, G. Lofstead, K. Moreland, R. Oldfield, K. Pedretti, A. Rodrigues, D. Thompson, T. Tucker, L. Ward, J. Van Dyke, C. Vaughan, and K. Wheeler<br>
 SAND2012-1750. Sandia National Laboratories. March 2012.<br>
 
-###2011
-<i>OVIS</i>, <i>Lightweight Data Metric Service (LDMS)</i>, and <i>Log File Analysis</i><br>
-[http://sc11.supercomputing.org SC|11] Seattle, WA, November 2011. <br>
+
+### 2011
+_OVIS_, _Lightweight Data Metric Service (LDMS)_, and _Log File Analysis_<br>
+[SC|11](http://sc11.supercomputing.org) Seattle, WA, November 2011. <br>
 - Exhibit ASC Booth 803 -- Demos & talk<br>
-- OVIS at [http://sc11.supercomputing.org/schedule/event_detail.php?evid=bof195 Petascale Systems Management BOF] -- Panelist &#x1F539; <br>	
+- OVIS at [ Petascale Systems Management BOF](http://sc11.supercomputing.org/schedule/event_detail.php?evid=bof195) -- _Panelist_ &#x1F539; 
 
 
-<i>Develop Feedback System for Intelligent Dynamic Resource Allocation to Improve Application Performance</i><br>
+_Develop Feedback System for Intelligent Dynamic Resource Allocation to Improve Application Performance_<br>
 J. Brandt, A. Gentile, D. Thompson and  T. Tucker<br>
 SAND2011-6301. Sandia National Laboratories. September 2011.
 
 
-<i> [[Media:OVIS-Resilience11.pdf| Framework for Enabling System Understanding]]</i><br>
+[_Framework for Enabling System Understanding_](papers/2011/OVIS-Resilience11.pdf)<br>
 J. Brandt, F. Chen, A. Gentile, [http://www2.latech.edu/~box/ C. Leangsuksun], J. Mayo, P. Pebay, D. Roe, N. Taerat, D. Thompson, and  M. Wong<br>
-[http://xcr.cenit.latech.edu/resilience2011/ 4th Workshop on Resiliency (Resilience) in High Performance Computing]<br>
-at [http://europar2011.bordeaux.inria.fr/ Euro-Par 2011], Bordeaux, France. August 2011.<br>
+[4th Workshop on Resiliency (Resilience) in High Performance Computing](http://xcr.cenit.latech.edu/resilience2011/) 
+at [Euro-Par 2011](http://europar2011.bordeaux.inria.fr/), Bordeaux, France. August 2011.
 
 
 <i>[http://www.springerlink.com/index/N716482669332271.pdf Baler: Deterministic, lossless log message clustering tool]</i><br>
