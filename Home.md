@@ -618,7 +618,7 @@ J. M. Brandt, N. M. Berry, R. A. Yao, B. M. Tsudama, and A. C. Gentile<br>
 -->
 
 ## Dataset Releases
-The ASCR funded exascale resilience project [http://portal.nersc.gov/project/m888/resilience/ Holistic Measurement Driven Resilience: Combining Operational Fault and Failure Measurements and Fault Injection for Quantifying Fault Detection and Impact] releases system datasets in support of resilience research.
+The ASCR funded exascale resilience project [Holistic Measurement Driven Resilience: Combining Operational Fault and Failure Measurements and Fault Injection for Quantifying Fault Detection and Impact]([http://portal.nersc.gov/project/m888/resilience/) releases system datasets in support of resilience research.
 
 ### 2019
 _Cielo Fault Injection Dataset 2016_<br>
