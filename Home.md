@@ -348,7 +348,7 @@ J. Brandt and A. Gentile<br>
 at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](http://www.cluster2014.org/), Madrid, Spain. Sept 2014.
 
 
-[_Memory Reliability and Performance Degradation_](papers/2014/SilentErrorsHpcmaspa2014.pdf) -- _Minitalk_ ([Extended Abstract](/papers/2014/SilentErrorsAbstractHpcmaspa2014.pdf))<br>
+[_Memory Reliability and Performance Degradation_](papers/2014/SilentErrorsHpcmaspa2014.pdf) -- _Minitalk_ ([Extended Abstract](papers/2014/SilentErrorsAbstractHpcmaspa2014.pdf))<br>
 Benjamin Allan<br>
 [_1st Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)_](https://sites.google.com/site/hpcmaspa2014/) 
 at [ IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](http://www.cluster2014.org/), Madrid, Spain. Sept 2014.
