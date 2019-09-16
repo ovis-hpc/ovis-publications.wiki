@@ -518,65 +518,66 @@ J. Brandt, A. Gentile, J. Mayo, P. Pébay, D. Roe, D. Thompson, and M. Wong<br>
 SAND 2009-2329, Sandia National Laboratories, April 2009
 
 
-
 [_OVIS: Scalable Real-time Analysis of Very Large Datasets_](other/2009/Handout-3-09v5.pdf)<br>
 Overview viewgraph. 2009.
 
-###2008
-<i>OVIS2: Whole System Monitoring and Analysis - Toward Understanding and Prediction</i><br>
+
+### 2008
+_OVIS2: Whole System Monitoring and Analysis - Toward Understanding and Prediction_<br>
 J. Brandt, B. Debusschere, A. Gentile, J. Mayo, P. Pébay, D. Thompson, and M. Wong<br>
-[http://sc08.supercomputing.org SC|08] Austin, TX. November 2008. <br>
+[SC|08](http://sc08.supercomputing.org) Austin, TX. November 2008. <br>
 - Exhibit Presentation and Demo
 
 
-<i>Combining System Characterization and Novel Execution Models to Achieve Scalable Robust Computing</i> -- Invited Presentation &#x1F539; <br>
+_Combining System Characterization and Novel Execution Models to Achieve Scalable Robust Computing_ -- _Invited Presentation_ &#x1F539; <br>
 H. Adalsteinsson, J. Brandt, B. Debusschere, A. Gentile, J. Mayo, P. Pebay, D. Thompson, and M. Wong<br>
 Workshop on Resiliency for Petascale HPC<br>
-at the [http://www.lanl.gov/conferences/lacss/2008/ Los Alamos Computer Science Symposium (LACSS 2008)], Santa Fe, NM. October 2008.
+at the [ Los Alamos Computer Science Symposium (LACSS 2008)](http://www.lanl.gov/conferences/lacss/2008/), Santa Fe, NM. October 2008.
 
 
-<i>[[Media:WDMDA2008.pdf|OVIS: Scalable, Real-time Statistical Analysis of Very Large Datasets]]</i> <br>
+[_OVIS: Scalable, Real-time Statistical Analysis of Very Large Datasets_](papers/2008/WDMDA2008.pdf)<br>
 J. Brandt, B. Debusschere, A. Gentile, J. Mayo, P. Pébay , D. Thompson, and M. Wong<br>
 2008 Sandia Workshop on Data Mining and Data Analysis<br>
 Extended abstract, SAND Report 2008-6109, Sandia National Laboratories, September 2008.
 
 
-<i>[[Media:resilience08.pdf|Using Probabilistic Characterization to Reduce Runtime Faults on HPC Systems]]</i><br>
+[_Using Probabilistic Characterization to Reduce Runtime Faults on HPC Systems_](papers/2008/Resilience08.pdf)<br>
 J. Brandt, B. Debusschere, A. Gentile, J. Mayo, P. Pébay , D. Thompson, and M. Wong<br>
-[http://xcr.cenit.latech.edu/resilience2008/ Workshop on Resiliency in High-Performance Computing (Resilience)] <br>
-at the [http://ccgrid2008.ens-lyon.fr/ 8th IEEE Symposium on Cluster Computing and the Grid (CCGRID)] Lyon, France, May 2008.
+[Workshop on Resiliency in High-Performance Computing (Resilience)](http://xcr.cenit.latech.edu/resilience2008/) 
+at the [8th IEEE Symposium on Cluster Computing and the Grid (CCGRID)](http://ccgrid2008.ens-lyon.fr/), Lyon, France, May 2008.
 
 
-<i>[[Media:ovis-ipdps08.pdf|OVIS-2: A Robust Distributed Architecture for Scalable RAS]]</i><br>
+[_OVIS-2: A Robust Distributed Architecture for Scalable RAS_](papers/2008/Ovis-ipdps08.pdf)<br>
 J. Brandt, B. Debusschere, A. Gentile, J. Mayo, P. Pébay, D. Thompson, and M. Wong<br>
 4th Workshop on System Management Techniques, Processes, and Services (SMTPS)<br>
-at the [http://www.ipdps.org/ 22nd IEEE Int'l. Parallel and Distributed Processing Symposium (IPDPS)] Miami, FL, April 2008.
+at the [22nd IEEE Int'l. Parallel and Distributed Processing Symposium (IPDPS)](http://www.ipdps.org/), Miami, FL, April 2008.
 
-###2007
-<i>OVIS-2: A Distributed Framework for Scalable Monitoring and Analysis of Large Computational Clusters</i><br>
+
+### 2007
+_OVIS-2: A Distributed Framework for Scalable Monitoring and Analysis of Large Computational Clusters_<br>
 J. Brandt, B. Debusschere, A. Gentile, J. Mayo, P. Pébay, D. Thompson, and M. Wong<br>
-[http://sc07.supercomputing.org SC|07] Reno, NV, November 2007.<br>
+[SC|07](http://sc07.supercomputing.org) Reno, NV, November 2007.<br>
 - Exhibit Presentation and Demo
 
-###2006
-<i>[[Media:SAND2006-7939.pdf|Monitoring Computational Clusters with OVIS]] </i><br>
+### 2006
+[_Monitoring Computational Clusters with OVIS_](papers/2006/SAND2006-7939.pdf)<br>
 J. M. Brandt, A. C. Gentile, P. P. Pébay and M. H. Wong<br>
 SAND Report 2006-7939, Sandia National Laboratories, December 2006.
 
 
-<i>OVIS: A Tool for Intelligent, Real-time Monitoring of Computational Clusters</i><br>
+_OVIS: A Tool for Intelligent, Real-time Monitoring of Computational Clusters__<br>
 J. M. Brandt, A. C. Gentile, J. Ortega, P. P. Pébay, D. C. Thompson, and M. H. Wong<br>
-[http://sc06.supercomputing.org SC|06] Tampa, FL, November 2006. <br>
+[SC|06](http://sc06.supercomputing.org) Tampa, FL, November 2006. <br>
 - Exhibit Presentation and Demo
 
 
-<i>[[Media:ipdps-2006.pdf|OVIS: A Tool for Intelligent, Real-time Monitoring of Computational Clusters]]</i><br>
+[_OVIS: A Tool for Intelligent, Real-time Monitoring of Computational Clusters_](papers/2006/ipdps-2006.pdf)<br>
 J. M. Brandt, A. C. Gentile, D. J. Hale, and P. P. Pébay<br>
 The 2nd Workshop on System Monitoring Tools for Large-Scale Parallel Systems (SMTPS)<br>
-at the [http://www.ipdps.org/ipdps2006/ 20th IEEE Int'l. Parallel and Distributed Processing Symposium (IPDPS)] Rhodes, Greece, April 2006.
+at the [20th IEEE Int'l. Parallel and Distributed Processing Symposium (IPDPS)](http://www.ipdps.org/ipdps2006/), Rhodes, Greece, April 2006.
 
 
-<i>[http://www.sandia.gov/csit/news/assets/docs/ras.pdf Distributed, Intelligent RAS System for Large Computational Clusters: FactSheet]</i><br> 
+[_Distributed, Intelligent RAS System for Large Computational Clusters: FactSheet_](http://www.sandia.gov/csit/news/assets/docs/ras.pdf)<br> 
 J. M. Brandt, A. C. Gentile, P. P. Pébay and M. H. Wong<br>
 Fact sheet, Sandia National Laboratories, April 2006.
 
