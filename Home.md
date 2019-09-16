@@ -507,13 +507,13 @@ J. Brandt, A. Gentile, J. Mayo, P. Pébay, D. Roe, D. Thompson, and M. Wong<br>
 [Workshop on Resiliency in High Performance Computing (Resilience)](http://xcr.cenit.latech.edu/resilience2009/)
 at the [18th ACM Int'l. Symposium on High Performance Distributed Computing (HPDC)](http://www.hpdc.org), Munich, Germany. June 2009.
 
-[_ Resource Monitoring and Management with OVIS to Enable HPC in Cloud Computing_](papers/2009/OVISCloud.pdf) -- _Best Paper Award_ &#x1F539; <br>
+[_Resource Monitoring and Management with OVIS to Enable HPC in Cloud Computing_](papers/2009/OVISCloud.pdf) -- _Best Paper Award_ &#x1F539; <br>
 J. Brandt, A. Gentile, J. Mayo, P. Pébay, D. Roe, D. Thompson, and M. Wong<br>
 5th Workshop on System Management Techniques, Processes, and Services (SMTPS) - Special Focus on Cloud Computing<br>
 at the [23rd IEEE Int'l. Parallel and Distributed Processing Symposium (IPDPS)](http://www.ipdps.org/), Rome, Italy. May 2009. 
 
 
-_OVIS 2.0 User's Guide) (Deprecated)<br>
+_OVIS 2.0 User's Guide_ (Deprecated)<br>
 J. Brandt, A. Gentile, J. Mayo, P. Pébay, D. Roe, D. Thompson, and M. Wong<br>
 SAND 2009-2329, Sandia National Laboratories, April 2009
 
