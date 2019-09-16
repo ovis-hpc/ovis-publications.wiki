@@ -617,22 +617,22 @@ J. M. Brandt, N. M. Berry, R. A. Yao, B. M. Tsudama, and A. C. Gentile<br>
 * [http://doeres.ncsa.illinois.edu/ Monitoring, Analysis, and Resiliency Team] - NCSA, U of I, SNL, NERSC, LANL Collaboration
 -->
 
-##Dataset Releases
+## Dataset Releases
 The ASCR funded exascale resilience project [http://portal.nersc.gov/project/m888/resilience/ Holistic Measurement Driven Resilience: Combining Operational Fault and Failure Measurements and Fault Injection for Quantifying Fault Detection and Impact] releases system datasets in support of resilience research.
 
-###2019
-<I>Cielo Fault Injection Dataset 2016</i><br>
+### 2019
+_Cielo Fault Injection Dataset 2016_<br>
 S. Jha, V. Formicola, A. Bonnie, M. Mason, D. Chen, F. Deng, A. Gentile, J. Brandt, L. Kaplan, J. Repik, J. Enos, M. Showerman, A. Greiner, Z. Kalbarczyk, R. Iyer, and W. Kramer. <br>
 LA-UR-19-22749, SAND2019-3531 O, Mar 2019.
 
-###2016
-<i>Mutrino Dataset 2/15-6/16 (12/16 Release)</i> ([http://portal.nersc.gov/project/m888/resilience/datasets/mutrino/about-mutrino1yr-v122016.pdf About])<br>
+### 2016
+_Mutrino Dataset 2/15-6/16 (12/16 Release)_([About](http://portal.nersc.gov/project/m888/resilience/datasets/mutrino/about-mutrino1yr-v122016.pdf))<br>
 J. Brandt, A. Gentile, and J. Repik <br>
 SAND2016-12310 O, Dec 2016<br>
-[Online]: [http://portal.nersc.gov/project/m888/resilience/ http://portal.nersc.gov/project/m888/resilience/datasets/mutrino/mutrino1yr-v122016.tgz]<br>
+[Online]: [http://portal.nersc.gov/project/m888/resilience/datasets/mutrino/mutrino1yr-v122016.tgz](http://portal.nersc.gov/project/m888/resilience/)
 
 
-<i>Mutrino Dataset 2/15-5/15 </i>([http://portal.nersc.gov/project/m888/resilience/datasets/mutrino/about-logs.051715.pdf About]) <br>
+_Mutrino Dataset 2/15-5/15_ ([About](http://portal.nersc.gov/project/m888/resilience/datasets/mutrino/about-logs.051715.pdf)) <br>
 J. Brandt, A. Gentile, and J. Repik <br>
 SAND2016-2449 O, Mar 2016<br>
-[Online]: [http://portal.nersc.gov/project/m888/resilience/ http://portal.nersc.gov/project/m888/resilience/datasets/mutrino/logs.051715.cr.tgz]<br>
+[Online]: [http://portal.nersc.gov/project/m888/resilience/datasets/mutrino/logs.051715.cr.tgz](http://portal.nersc.gov/project/m888/resilience/)
