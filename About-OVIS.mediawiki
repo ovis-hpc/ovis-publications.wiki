@@ -15,7 +15,7 @@ The [http://github.com/ovis-hpc/ovis current release version] of OVIS enables in
 
 OVIS has been used for investigation of network congestion evolution in large-scale systems. 
 
-[[Image:BW_Cube_still.png|thumb|300px| Investigation of network congestion evolution on NCSA's Blue Waters Gemini Network (27,648 compute nodes)]]
+<!--[[Image:BW_Cube_still.png|thumb|300px| Investigation of network congestion evolution on NCSA's Blue Waters Gemini Network (27,648 compute nodes)]] -->
 
 Additional features in development include association of application phases and performance in conjunction with system state data.
 
