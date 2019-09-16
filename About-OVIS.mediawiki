@@ -44,6 +44,7 @@ system values on only those components participating in the job. -->
 === Log Message Analysis ===
 <!-- OVIS includes prototype capabilities for log message searching. Additionally, OVIS analyses include the [[Baler_public|Baler]] tool for log message clustering.-->
 OVIS analyses include the Baler tool for log message clustering.
+
  
 === Decision Support ===
 The OVIS project includes research work in determining intelligent response to conditions of interest. This includes dynamic application (re-)mapping based upon application needs and resource state and invocation of resiliency responses upon discovery of potential pre-failure and/or abnormal conditions.
