@@ -4,14 +4,14 @@ __NOTOC__
 OVIS is a modular system for HPC data collection, transport, storage, analysis, visualization, and response. The OVIS project seeks to enable more effective use of High Performance Computational Clusters via greater understanding of applications' use of resources, including the effects of competition for shared resources; discovery of abnormal system conditions; and intelligent response to conditions of interest.
 
 === Data Collection, Transport, and Storage ===
-<font color="green">The Lightweight Distributed Metric Service ([[FAQ Public|LDMS]])</font> is the OVIS data collection and transport system. LDMS provides capabilities for lightweight run-time collection of high-fidelity data. Data can be accessed on-node or transported off node. Additionally, LDMS can store data in a variety of storage options.
-* <i><font color="green">[http://www.rd100conference.com/awards/winners-finalists/5494/a-platform-snapshot/ LDMS wins 2015 R&D 100 award!]</font></i>
+The Lightweight Distributed Metric Service is the OVIS data collection and transport system. LDMS provides capabilities for lightweight run-time collection of high-fidelity data. Data can be accessed on-node or transported off node. Additionally, LDMS can store data in a variety of storage options.
+<!--* <i><font color="green">[http://www.rd100conference.com/awards/winners-finalists/5494/a-platform-snapshot/ LDMS wins 2015 R&D 100 award!]</font></I> -->
 <!--[http://www.rd100awards.com/2015-rd-100-award-winners-->
 <!-- * <i>[https://www.youtube.com/watch?v=cRWj_7EfoK4 LDMS video]</i> -->
 
 === Analysis and Visualization ===
 OVIS data can be used for understanding system state and resource utilization.
-The [http://github.com/ovis-hpc/ovis current release version] of OVIS enables in transit calculations of functions of metrics at an aggregator before storing or forwarding data to additional consumers. A more flexible analysis and visualization pipeline is in development.  
+The current release version of OVIS enables in transit calculations of functions of metrics at an aggregator before storing or forwarding data to additional consumers. A more flexible analysis and visualization pipeline is in development.  
 
 OVIS has been used for investigation of network congestion evolution in large-scale systems. 
 
@@ -49,11 +49,11 @@ system values on only those components participating in the job.
 OVIS analyses include the Baler tool for log message clustering.
  
 === Decision Support ===
-The OVIS project includes [[Publications_and_presentations| research work]] in determining intelligent response to conditions of interest. This includes dynamic application (re-)mapping based upon application needs and resource state and invocation of resiliency responses upon discovery of potential pre-failure and/or abnormal conditions.
+The OVIS project includes research work in determining intelligent response to conditions of interest. This includes dynamic application (re-)mapping based upon application needs and resource state and invocation of resiliency responses upon discovery of potential pre-failure and/or abnormal conditions.
 
 == Collaborative Analysis Support ==
 
-[[Shaun]], a cluster supporting collaboration in HPC data analytics, is coming soon.
+Shaun, a cluster supporting collaboration in HPC data analytics, is coming soon.
 
 <!--
 <font color="blue" size="+1">The OVIS project addresses scalable, real-time statistical analysis of very large data sets.</font>
