@@ -321,46 +321,46 @@ Minisymposium on Topology Mapping and Locality<br>
 at the [SIAM Conf. on Computational Science and Engineering (CSE 15)](http://www.siam.org/meetings/cse15/), Salt Lake City, UT. Mar 2015.<br>
 
 
-###2014
-<i> Extreme-scale HPC Monitoring</i><br>
-In [http://www.sandia.gov/news/publications/computing_reports/_assets/documents/HPC_AnnualReport2014_FNL.pdf Sandia National Laboratories HPC Annual Report 2014].
+### 2014
+_Extreme-scale HPC Monitoring_<br>
+In [Sandia National Laboratories HPC Annual Report 2014](http://www.sandia.gov/news/publications/computing_reports/_assets/documents/HPC_AnnualReport2014_FNL.pdf), 2014.
 
 
-<I>[[Media:SC14_Final.pdf|Lightweight Distributed Metric Service: A Scalable Infrastructure for Continuous Monitoring of Large Scale Computing Systems and Applications]]</i><br>
+[_Lightweight Distributed Metric Service: A Scalable Infrastructure for Continuous Monitoring of Large Scale Computing Systems and Applications_](papers/2014/SC14_Final.pdf "Lightweight Distributed Metric Service: A Scalable Infrastructure for Continuous Monitoring of Large Scale Computing Systems and Applications")<br>
 A. Agelastos, B. Allan, J. Brandt, P. Cassella, J. Enos, J. Fullop, A. Gentile, S. Monk, N. Naksinehaboon, J. Ogden, M. Rajan, M. Showerman, J. Stevenson, N. Taerat, and T. Tucker<br>
-[http://sc14.supercomputing.org IEEE/ACM Int'l. Conf. for High Performance Storage, Networking, and Analysis (SC14)] New Orleans, LA. Nov 2014.
+[IEEE/ACM Int'l. Conf. for High Performance Storage, Networking, and Analysis (SC14)](http://sc14.supercomputing.org) New Orleans, LA. Nov 2014.
 <!-- (Acceptance rate < 21% (82/394)) -->
 
 
-<i>[https://sites.google.com/site/monitoringlargescalehpcsystems/special-events/sc14-bof Monitoring Large-Scale HPC Systems: Issues and Approaches] -- BOF Session Organizer&#x1F539; </i><br>
-[http://sc14.supercomputing.org IEEE/ACM Int'l. Conf. for High Performance Storage, Networking, and Analysis (SC14)] New Orleans, LA. Nov 2014.
+[_Monitoring Large-Scale HPC Systems: Issues and Approaches_](https://sites.google.com/site/monitoringlargescalehpcsystems/special-events/sc14-bof) -- _BOF Session Organizer_ &#x1F539; <br>
+[IEEE/ACM Int'l. Conf. for High Performance Storage, Networking, and Analysis (SC14)](http://sc14.supercomputing.org), New Orleans, LA. Nov 2014.
 
 
-<i>[[Media:hpcmaspa2014_raamp.pdf|Demonstrating Improved Application Performance Using Dynamic Monitoring and Task Mapping]]</i><br>
+[Demonstrating Improved Application Performance Using Dynamic Monitoring and Task Mapping](/papers/2014/Hpcmaspa2014_raamp.pdf)<br>
 J. Brandt, K. Devine, A. Gentile, and K. Pedretti<br>
-[https://sites.google.com/site/hpcmaspa2014/ 1st Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA) ]<br>
-at [http://www.cluster2014.org/ IEEE Int'l. Conf. on Cluster Computing (CLUSTER)] Madrid, Spain. Sept 2014.<br>
+[1st Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA) ](https://sites.google.com/site/hpcmaspa2014/)
+at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](http://www.cluster2014.org/), Madrid, Spain. Sept 2014.
 
 
-<i>Monitoring Application Resource Utilization on the Intel PHI Coprocessor</i> - Minitalk <br>
+_Monitoring Application Resource Utilization on the Intel PHI Coprocessor_ -- _Minitalk_ <br>
 J. Brandt and A. Gentile<br>
-[https://sites.google.com/site/hpcmaspa2014/ 1st Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA) ]<br>
-at [http://www.cluster2014.org/ IEEE Int'l. Conf. on Cluster Computing (CLUSTER)] Madrid, Spain. Sept 2014.<br>
+[_1st Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)_](https://sites.google.com/site/hpcmaspa2014/) 
+at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](http://www.cluster2014.org/), Madrid, Spain. Sept 2014.
 
 
-<i>[[Media:SilentErrorsHpcmaspa2014.pdf|Memory Reliability and Performance Degradation]]</i> - Minitalk <i>[[Media:SilentErrorsAbstractHpcmaspa2014.pdf|(Extended Abstract)]]</i><br>
+_Memory Reliability and Performance Degradation_ -- _Minitalk_ ([Extended Abstract](/abstracts/2014/SilentErrorsAbstractHpcmaspa2014.pdf))<br>
 Benjamin Allan<br>
-[https://sites.google.com/site/hpcmaspa2014/ 1st Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA) ]<br>
-at [http://www.cluster2014.org/ IEEE Int'l. Conf. on Cluster Computing (CLUSTER)] Madrid, Spain. Sept 2014.<br>
+[_1st Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)_](https://sites.google.com/site/hpcmaspa2014/) 
+at [ IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](http://www.cluster2014.org/), Madrid, Spain. Sept 2014.
 
 
-<i>Large Scale System Monitoring and Analysis on Blue Waters Using OVIS</i> -- Best Paper Finalist &#x1F539; <br>
+_Large Scale System Monitoring and Analysis on Blue Waters Using OVIS_ -- _Best Paper Finalist_ &#x1F539; <br>
 M. Showerman, J. Enos, J. Fullop ([http://www.ncsa.illinois.edu/ NCSA]), P. Cassella (Cray), N. Naksinehaboon, N. Taerat, T. Tucker (OGC), J. Brandt, A. Gentile, and B. Allan (SNL)<br>
-[https://ssl.linklings.net/conferences/cug/cug2014_program/views/at_a_glance.html Cray User's Group (CUG)], Lugano, Switzerland. May 2014. <br>
+[Cray User's Group (CUG)](https://ssl.linklings.net/conferences/cug/cug2014_program/views/at_a_glance.html), Lugano, Switzerland. May 2014. 
 
 
-<i>Large Scale HPC Monitoring</i><br>
-[http://research.nmsu.edu/areas/computer/ New Mexico State University], Las Cruses, NM. April 2014. <br>
+_Large Scale HPC Monitoring_<br>
+[New Mexico State University](http://research.nmsu.edu/areas/computer/), Las Cruses, NM. April 2014.
 
 ###2013
 
