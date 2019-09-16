@@ -270,58 +270,55 @@ _Monitoring Large Scale HPC Platforms: Issues, Approaches, and Experiences_<br>
 [Univ. of Central Florida](http://www.cecs.ucf.edu), Jan 2016.
 
 ### 2015
-[[Image:randd2015-pic.jpg|right|thumb|150px|LDMS receives [http://www.rd100awards.com/2015-rd-100-award-winners 2015 R&D100 award] (Sandia ceremony)]]
+<!-- [[Image:randd2015-pic.jpg|right|thumb|150px|LDMS receives [http://www.rd100awards.com/2015-rd-100-award-winners 2015 R&D100 award] (Sandia ceremony)]] -->
 
 
-<i>[http://scdoe.info/2015/11/09/jim-brandt-sandia/ HPC Monitoring, Understanding, and Performance: Where Less is Less] -- Featured Presentation at DOE Booth &#x1F539; </i><br>
+[_HPC Monitoring, Understanding, and Performance: Where Less is Less_](http://scdoe.info/2015/11/09/jim-brandt-sandia/) -- _Featured Presentation at DOE Booth_ &#x1F539; <br>
 J. Brandt<br>
-at [http://scdoe.info/booth-schedule/ IEEE/ACM Int'l. Conf. for High Performance Storage, Networking, and Analysis (SC15)] Austin, TX. Nov 2015.<br>
+at [IEEE/ACM Int'l. Conf. for High Performance Storage, Networking, and Analysis (SC15)](http://scdoe.info/booth-schedule/) Austin, TX. Nov 2015.
 
 
-<i>[http://scdoe.info/booth-schedule/ LDMS Demo] at DOE Booth</i> SC15 Nov 2015.
+[_LDMS Demo_](http://scdoe.info/booth-schedule/) at DOE Booth SC15 Nov 2015.
 
 
-<i>[https://sites.google.com/site/monitoringlargescalehpcsystems/special-events/sc15-bof Monitoring Large-Scale HPC Systems: Data Analytics and Insights] - BOF Session Organizer &#x1F539; </i><br>
-at [http://sc15.supercomputing.org IEEE/ACM Int'l. Conf. for High Performance Storage, Networking, and Analysis (SC15)] Austin, TX. Nov 2015.
+[_Monitoring Large-Scale HPC Systems: Data Analytics and Insights_](https://sites.google.com/site/monitoringlargescalehpcsystems/special-events/sc15-bof) - _BOF Session Organizer_ &#x1F539; <br>
+at [IEEE/ACM Int'l. Conf. for High Performance Storage, Networking, and Analysis (SC15)](http://sc15.supercomputing.org) Austin, TX. Nov 2015.
 
 
-<i>[[Media:ISAV15.pdf|Infrastructure for In Situ System Monitoring and Application Data Analysis]]</i><br>
+[_Infrastructure for In Situ System Monitoring and Application Data Analysis_](papers/2015/ISAV15.pdf)<br>
 J. Brandt, K. Devine, and A. Gentile<br>
-[http://vis.lbl.gov/Events/ISAV-2015/ In Situ Infrastructures for Enabling Extreme-scale Analysis and Visualization (ISAV 2015)]<br>
-at [http://sc15.supercomputing.org IEEE/ACM Int'l. Conf. for High Performance Storage, Networking, and Analysis (SC15)], Austin, TX. Nov 2015.
+[In Situ Infrastructures for Enabling Extreme-scale Analysis and Visualization (ISAV 2015)](http://vis.lbl.gov/Events/ISAV-2015/ at [IEEE/ACM Int'l. Conf. for High Performance Storage, Networking, and Analysis (SC15)](http://sc15.supercomputing.org), Austin, TX. Nov 2015.
 
 
-<i>[[Media:hpcmaspa2015_NewSystems.pdf|New Systems, New Behaviors, New Patterns: Monitoring Insights from System Standup]]</i><br>
+[_New Systems, New Behaviors, New Patterns: Monitoring Insights from System Standup_](papers/2015/hpcmaspa2015_NewSystems.pdf)<br>
 J. Brandt, A. Gentile, C. Martin, J. Repik, and N. Taerat<br>
-[https://sites.google.com/site/hpcmaspa2015/ Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA) ]<br>
-at [http://www.cluster2015.org/ IEEE Int'l. Conf. on Cluster Computing (CLUSTER)] Chicago, IL. Sept 2015.<br>
+[Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2015/) at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](http://www.cluster2015.org/) Chicago, IL. Sept 2015.
 
 
-<i>Extending LDMS  to Enable Performance Monitoring in Multi-Core Applications</i><br>
+_Extending LDMS  to Enable Performance Monitoring in Multi-Core Applications_<br>
 S. Feldman, D. Zhang, D. Dechev, and J. Brandt<br>
-[https://sites.google.com/site/hpcmaspa2015/ Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA) ]<br>
-at [http://www.cluster2015.org/ IEEE Int'l. Conf. on Cluster Computing (CLUSTER)] Chicago, IL. Sept 2015.<br>
+[Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA) ](https://sites.google.com/site/hpcmaspa2015/) at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](http://www.cluster2015.org/) Chicago, IL. Sept 2015.<br>
 
 
-<i>[[Media:15_CLUSTER.pdf|Toward Rapid Understanding of Production HPC Applications and Systems]]</i><br>
+[_Toward Rapid Understanding of Production HPC Applications and Systems_](papers/2015/15_CLUSTER.pdf)<br>
 A. Agelastos, B. Allan, J. Brandt, A. Gentile, S. Lefantzi, S. Monk, J. Ogden, M. Rajan, and J. Stevenson<br>
-[http://www.mcs.anl.gov/ieeecluster2015/ IEEE Int'l. Conf. on Cluster Computing (CLUSTER)], Chicago, IL. Sept 2015.
+[IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](http://www.mcs.anl.gov/ieeecluster2015/), Chicago, IL. Sept 2015.
 
 
-<i>[[Media:CUG_2015_ACES.pdf|Enabling Advanced Operational Analysis Through Multi-Subsystem Data Integration on Trinity]] -- Best Paper Finalist &#x1F539; </i><br>
+[_Enabling Advanced Operational Analysis Through Multi-Subsystem Data Integration on Trinity_](papers/2015/CUG_2015_ACES.pdf) -- _Best Paper Finalist_ &#x1F539; <br>
 J. Brandt, D. DeBonis, A. Gentile, J. Lujan, C. Martin, D. Martinez, S. Olivier, K. Pedretti, N. Taerat, and R. Velarde<br>
-[https://cug.org/CUG2015 Cray User's Group (CUG)], Chicago, IL. April 2015.
+[Cray User's Group (CUG)](https://cug.org/CUG2015), Chicago, IL. April 2015.
 
 
-<i>Scalable Integrated High-Fidelity Continuous Monitoring</i><br>
+_Scalable Integrated High-Fidelity Continuous Monitoring_<br>
 at System Monitoring of Cray Systems BoF<br>
-at [https://cug.org/CUG2015 Cray User's Group (CUG)], Chicago, IL. April 2015.
+at [Cray User's Group (CUG)](https://cug.org/CUG2015), Chicago, IL. April 2015.
 
 
-<i>Demonstrating Improved Application Performance Using Dynamic Monitoring and Task Mapping -- Minisymposium Presentation </i><br>
+_Demonstrating Improved Application Performance Using Dynamic Monitoring and Task Mapping_ -- _Minisymposium Presentation_<br>
 J. Brandt, K. Devine, A. Gentile, and K. Pedretti<br>
 Minisymposium on Topology Mapping and Locality<br>
-at the [http://www.siam.org/meetings/cse15/ SIAM Conf. on Computational Science and Engineering (CSE 15)], Salt Lake City, UT. Mar 2015.<br>
+at the [SIAM Conf. on Computational Science and Engineering (CSE 15)](http://www.siam.org/meetings/cse15/), Salt Lake City, UT. Mar 2015.<br>
 
 
 ###2014
