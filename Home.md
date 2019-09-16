@@ -480,47 +480,46 @@ at the [SIAM Conf. on Parallel Processing and Scientific Computing (PP10)](http:
 
 
 ### 2009
-[[Image:group-pic.jpg|right|thumb|150px|OVIS and XCR Researchers at LaTech]]
-<i>OVIS in HPC: Information Fusion for Resilience</i><br>
-[http://www.latech.edu Louisiana Tech University] [http://www2.latech.edu/~box Host: Box Leangsuksun] Ruston, LA. December 2009.
+<!--[[Image:group-pic.jpg|right|thumb|150px|OVIS and XCR Researchers at LaTech]] -->
+_OVIS in HPC: Information Fusion for Resilience_<br>
+[Louisiana Tech University](http://www.latech.edu)[Host: Box Leangsuksun](http://www2.latech.edu/~box), Ruston, LA. December 2009.
 
 
-<i>Failure Prediction and Resilience in Large-Scale HPC Platforms</i><br>
-[http://sc09.supercomputing.org SC|09] Portland, OR, November 2009. <br>
+_Failure Prediction and Resilience in Large-Scale HPC Platforms_<br>
+[SC|09](http://sc09.supercomputing.org) Portland, OR, November 2009. <br>
 - Exhibit Presentation and Demo
 
 
-<i>Advanced ParaView Visualization</i><br>
+_Advanced ParaView Visualization_<br>
 K. Moreland, J. Ahrens, D. DeMarle, D. Thompson, P. Pébay and N. Fabian<br>
 peer-reviewed tutorial on the use of statistics engines
-at the [http://vis.computer.org/VisWeek2009 IEEE VisWeek 2009], Atlantic City, NJ. October 2009.
+at the [IEEE VisWeek 2009](http://vis.computer.org/VisWeek2009), Atlantic City, NJ. October 2009.
 
 
-<i>Data Fusion and Statistical Analysis: Piercing the Darkness of the Black Box</I> -- Invited Presentation &#x1F539; <br>
+_Data Fusion and Statistical Analysis: Piercing the Darkness of the Black Box_ -- _Invited Presentation_ &#x1F539; <br>
 J. Brandt, F. Chen, V. De Sapio, A. Gentile, J. Mayo, P. Pébay, D. Roe, D. Thompson, and M. Wong<br>
-[http://www.lanl.gov/conferences/lacss/2009/agenda/workshops.shtml Workshop on Resiliency for Petascale HPC]<br>
-at the [http://www.lanl.gov/conferences/lacss/2009/ Los Alamos Computer Science Symposium (LACSS 2009)], Santa Fe, NM. October 2009.
+[Workshop on Resiliency for Petascale HPC](http://www.lanl.gov/conferences/lacss/2009/agenda/workshops.shtml) 
+at the [ Los Alamos Computer Science Symposium (LACSS 2009)](http://www.lanl.gov/conferences/lacss/2009/), Santa Fe, NM. October 2009.
 
 
-<i>[[Media:OVISHPDC09-rev.pdf| Methodologies for Advance Warning of Compute Cluster Problems via Statistical Analysis: A Case Study]]</i><br>
+[_Methodologies for Advance Warning of Compute Cluster Problems via Statistical Analysis: A Case Study_](papers/2009/OVISHPDC09-rev.pdf)<br> 
 J. Brandt, A. Gentile, J. Mayo, P. Pébay, D. Roe, D. Thompson, and M. Wong<br>
-[http://xcr.cenit.latech.edu/resilience2009/ Workshop on Resiliency in High Performance Computing (Resilience)]<br>
-at the [http://www.hpdc.org 18th ACM Int'l. Symposium on High Performance Distributed Computing (HPDC)] Munich, Germany. June 2009.<br>
+[Workshop on Resiliency in High Performance Computing (Resilience)](http://xcr.cenit.latech.edu/resilience2009/)
+at the [18th ACM Int'l. Symposium on High Performance Distributed Computing (HPDC)](http://www.hpdc.org), Munich, Germany. June 2009.
 
-
-<i>[[Media:OVISCloud.pdf | Resource Monitoring and Management with OVIS to Enable HPC in Cloud Computing]]</i> -- Best Paper Award &#x1F539;
-<br>
+[_ Resource Monitoring and Management with OVIS to Enable HPC in Cloud Computing_](papers/2009/OVISCloud.pdf) -- _Best Paper Award_ &#x1F539; <br>
 J. Brandt, A. Gentile, J. Mayo, P. Pébay, D. Roe, D. Thompson, and M. Wong<br>
 5th Workshop on System Management Techniques, Processes, and Services (SMTPS) - Special Focus on Cloud Computing<br>
-at the [http://www.ipdps.org/ 23rd IEEE Int'l. Parallel and Distributed Processing Symposium (IPDPS)] Rome, Italy. May 2009. <br>
+at the [23rd IEEE Int'l. Parallel and Distributed Processing Symposium (IPDPS)](http://www.ipdps.org/), Rome, Italy. May 2009. 
 
 
-<i>OVIS 2.0 User's Guide</i> (Deprecated)<br>
+_OVIS 2.0 User's Guide) (Deprecated)<br>
 J. Brandt, A. Gentile, J. Mayo, P. Pébay, D. Roe, D. Thompson, and M. Wong<br>
 SAND 2009-2329, Sandia National Laboratories, April 2009
 
 
-<i>[[Media:Handout-3-09v5.pdf | OVIS: Scalable Real-time Analysis of Very Large Datasets]]</i><br>
+
+[_OVIS: Scalable Real-time Analysis of Very Large Datasets_](other/2009/Handout-3-09v5.pdf)<br>
 Overview viewgraph. 2009.
 
 ###2008
