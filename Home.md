@@ -549,7 +549,7 @@ at the [8th IEEE Symposium on Cluster Computing and the Grid (CCGRID)](http://cc
 
 [_OVIS-2: A Robust Distributed Architecture for Scalable RAS_](papers/2008/Ovis-ipdps08.pdf)<br>
 J. Brandt, B. Debusschere, A. Gentile, J. Mayo, P. Pébay, D. Thompson, and M. Wong<br>
-4th Workshop on System Management Techniques, Processes, and Services (SMTPS)<br>
+4th Workshop on System Management Techniques, Processes, and Services (SMTPS) 
 at the [22nd IEEE Int'l. Parallel and Distributed Processing Symposium (IPDPS)](http://www.ipdps.org/), Miami, FL, April 2008.
 
 
@@ -571,7 +571,7 @@ J. M. Brandt, A. C. Gentile, J. Ortega, P. P. Pébay, D. C. Thompson, and M. H. 
 - Exhibit Presentation and Demo
 
 
-[_OVIS: A Tool for Intelligent, Real-time Monitoring of Computational Clusters_](papers/2006/ipdps-2006.pdf)<br>
+[_OVIS: A Tool for Intelligent, Real-time Monitoring of Computational Clusters_](papers/2006/Ipdps-2006.pdf)<br>
 J. M. Brandt, A. C. Gentile, D. J. Hale, and P. P. Pébay<br>
 The 2nd Workshop on System Monitoring Tools for Large-Scale Parallel Systems (SMTPS)<br>
 at the [20th IEEE Int'l. Parallel and Distributed Processing Symposium (IPDPS)](http://www.ipdps.org/ipdps2006/), Rhodes, Greece, April 2006.
