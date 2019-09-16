@@ -451,37 +451,36 @@ J. M. Brandt, A. C. Gentile, J. Mayo, P. Pébay, D. Thompson, and M. H. Wong<br>
 Sandia Report SAND2010-4289, Sandia National Laboratories, June 2010.
 
 
-HERE...
-
-<i>[[Media:OVIS-FTXS10.pdf| Quantifying Effectiveness of Failure Prediction and Response in HPC Systems: Methodology and Example]]</i><br>
+[_Quantifying Effectiveness of Failure Prediction and Response in HPC Systems: Methodology and Example_](papers/2010/OVIS-FTXS10.pdf)<br> 
 J. Brandt, F. Chen, V. De Sapio, A. Gentile, J. Mayo, P. Pébay, D. Roe, D. Thompson, and M. Wong<br>
-[http://institute.lanl.gov/resilience/workshops/ftxs2010/ 1st Int'l Workshop on Fault-Tolerance for HPC at Extreme Scale (FTXS) ] <br>
-at the [http://www.dsn.org 40th Annual IEEE/IFIP Int'l. Conf. on Dependable Systems and Networks (DSN)] Chicago, IL. June 2010.
+[1st Int'l Workshop on Fault-Tolerance for HPC at Extreme Scale (FTXS) ](http://institute.lanl.gov/resilience/workshops/ftxs2010/)
+at the [40th Annual IEEE/IFIP Int'l. Conf. on Dependable Systems and Networks (DSN)](http://www.dsn.org) Chicago, IL. June 2010.
 
 
-<i>[[Media:OVIS-Resilience10.pdf| Using Cloud Constructs and Predictive Analysis to Enable Pre-Failure Process Migration in HPC Systems]]</i><br>
+[_Using Cloud Constructs and Predictive Analysis to Enable Pre-Failure Process Migration in HPC Systems_](papers/2010/OVIS-Resilience10.pdf)<br> 
 J. Brandt, F. Chen, V. De Sapio, A. Gentile, J. Mayo, P. Pébay, D. Roe, D. Thompson, and M. Wong<br>
-[http://xcr.cenit.latech.edu/resilience2010/ Workshop on Resiliency in High-Performance Computing (Resilience) in Clusters, Clouds, and Grids ] <br>
-at the [http://www.manjrasoft.com/ccgrid2010/mainpage.html 10th IEEE Int'l. Symposium on Cluster, Cloud, and Grid Computing (CCGRID)] Melbourne, Australia. May 2010.
+[Workshop on Resiliency in High-Performance Computing (Resilience) in Clusters, Clouds, and Grids ](http://xcr.cenit.latech.edu/resilience2010/) 
+at the [10th IEEE Int'l. Symposium on Cluster, Cloud, and Grid Computing (CCGRID)](http://www.manjrasoft.com/ccgrid2010/mainpage.html), Melbourne, Australia. May 2010.
 
 
-<i>[[Media:OVIS-SMTPS10.pdf| Combining Virtualization, Resource Characterization, and Resource Management to Enable Efficient High Performance Compute Platforms Through Intelligent Dynamic Resource Allocation]]</i><br>
+[_Combining Virtualization, Resource Characterization, and Resource Management to Enable Efficient High Performance Compute Platforms Through Intelligent Dynamic Resource Allocation_](papers/2010/OVIS-SMTPS10.pdf)<br> 
 J. Brandt, F. Chen, V. De Sapio, A. Gentile, J. Mayo, P. Pébay, D. Roe, D. Thompson, and M. Wong<br>
-[http://www.ece.rutgers.edu/~smtps/ 6th Workshop on System Management Techniques, Processes, and Services (SMTPS) - Special Focus on Cloud Computing]<br>
-at the [http://www.ipdps.org/ 24th IEEE Int'l. Parallel and Distributed Processing Symposium (IPDPS)] Atlanta, GA. April 2010. <br>
+[6th Workshop on System Management Techniques, Processes, and Services (SMTPS) - Special Focus on Cloud Computing](http://www.ece.rutgers.edu/~smtps/) 
+at the [24th IEEE Int'l. Parallel and Distributed Processing Symposium (IPDPS)](http://www.ipdps.org/), Atlanta, GA. April 2010. 
+
 <!--<i>System and Method for Statistically Monitoring and Analyzing Sensed Conditions</i><br>
 P. Pebay, J. Brandt, A. Gentile, D. Hale, Y. Marzouk, and D. Thompson<br>
 US Patent Application Serial No. 11/526,283. Filed on Sep. 21 2006. Allowed on Mar. 9, 2010. Issued on July 13, 2010. <br>-->
 
 
-<i>Scalable Information Fusion for Fault Tolerance in Large-Scale HPC -- Minisymposium Presentation &#x1F539; </i><br>
+_Scalable Information Fusion for Fault Tolerance in Large-Scale HPC_ -- _Minisymposium Presentation_ &#x1F539; <br>
 J. Brandt, F. Chen, V. De Sapio, A. Gentile, J. Mayo, P. Pébay, D. Roe, D. Thompson, and M. Wong<br>
 Minisymposium on Vertically Integrated Fault Tolerance for Large-Scale Scientific Computing<br>
-at the [http://www.siam.org/meetings/pp10/ SIAM Conf. on Parallel Processing and Scientific Computing (PP10)], Seattle, WA. Feb 2010.<br>
+at the [SIAM Conf. on Parallel Processing and Scientific Computing (PP10)](http://www.siam.org/meetings/pp10/), Seattle, WA. Feb 2010.<br>
 <!-- * <i>Abstract: Fault tolerance enabled by predictive capabilities and the invocation of time-critical response relies on the fusion of large amounts of data in disparate forms from system components, applications, and resource managers. This talk presents strategies and implementations for highly scalable data collection, fusion, exploration, analysis, visualization, and triggering of response addressing actual scenarios in HPC systems.</i> -->
 
 
-###2009
+### 2009
 [[Image:group-pic.jpg|right|thumb|150px|OVIS and XCR Researchers at LaTech]]
 <i>OVIS in HPC: Information Fusion for Resilience</i><br>
 [http://www.latech.edu Louisiana Tech University] [http://www2.latech.edu/~box Host: Box Leangsuksun] Ruston, LA. December 2009.
