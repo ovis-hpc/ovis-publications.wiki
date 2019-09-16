@@ -148,7 +148,7 @@ M. Showerman, J. Brandt, and A. Gentile<br>
 [Cray Users Group (CUG)](https://cug.org/CUG2018), May 2018.
 
 
-[Runtime HPC System and Application Performance Assessment and Diagnostics](posters/2018/CODA18_Poster.pdf)<br>
+[_Runtime HPC System and Application Performance Assessment and Diagnostics_](posters/2018/CODA18_Poster.pdf)<br>
 J. Brandt, A. Gentile, Jon Cook, B. Allan, Jeanine Cook, O. Aaziz, T. Tucker, N. Naksinehaboon, N. Taerat, E. Ates, O. Tuncer, M. Egele, A. Turk, and A. Coskun<br>
 [Conference on Data Analysis (CODA)](http://www.cvent.com/events/coda-2018-conference-on-data-analysis-2018/event-summary-3e85bd2488b946d59cf84337876019e7.aspx), Sante Fe, NM, March 2018.
 
