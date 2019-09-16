@@ -290,7 +290,7 @@ J. Brandt, K. Devine, and A. Gentile<br>
 [In Situ Infrastructures for Enabling Extreme-scale Analysis and Visualization (ISAV 2015)](http://vis.lbl.gov/Events/ISAV-2015/) at [IEEE/ACM Int'l. Conf. for High Performance Storage, Networking, and Analysis (SC15)](http://sc15.supercomputing.org), Austin, TX. Nov 2015.
 
 
-[_New Systems, New Behaviors, New Patterns: Monitoring Insights from System Standup_](papers/2015/hpcmaspa2015_NewSystems.pdf)<br>
+[_New Systems, New Behaviors, New Patterns: Monitoring Insights from System Standup_](papers/2015/Hpcmaspa2015_NewSystems.pdf)<br>
 J. Brandt, A. Gentile, C. Martin, J. Repik, and N. Taerat<br>
 [Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2015/) at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](https://www.mcs.anl.gov/ieeecluster2015/) Chicago, IL. Sept 2015.
 
