@@ -582,33 +582,34 @@ J. M. Brandt, A. C. Gentile, P. P. Pébay and M. H. Wong<br>
 Fact sheet, Sandia National Laboratories, April 2006.
 
 
-###2005
-<i>Bayesian Inference for Intelligent, Real-time Monitoring of Computational Clusters</i><br>
+### 2005
+_Bayesian Inference for Intelligent, Real-time Monitoring of Computational Clusters_<br>
 J. M. Brandt, A. C. Gentile, D. J. Hale, Y. M. Marzouk, and P. P. Pébay<br>
-[http://sc05.supercomputing.org SC|05] Seattle, Washington, November 2005. <br>
-- Exhibit Presentation, Demo, and [[Media:SC05F.pdf|Flier]]<br>
+[SC|05](http://sc05.supercomputing.org) Seattle, Washington, November 2005. <br>
+- Exhibit Presentation, Demo, and [Flier](other/2005/SC05F.pdf)<br>
 - Conference Poster 
 
 
-<i>[[Media:ieee-cluster05.pdf| Meaningful Automated Statistical Analysis of Large Computational Clusters]]</i><br> 
+[_Meaningful Automated Statistical Analysis of Large Computational Clusters_](papers/2005/ieee-cluster05.pdf)<br>
 J. M. Brandt, A. C. Gentile, Y. M. Marzouk, and P. P. Pébay<br>
-at [http://www.cluster2005.org IEEE Int'l. Conf. on Cluster Computing (CLUSTER)] Boston MA, September 2005. 
+at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](http://www.cluster2005.org), Boston MA, September 2005. 
 
 
-<i>[[Media:SAND2005-4558.pdf| Meaningful Automated Statistical Analysis of Large Computational Clusters]] </i><br>
+[_Meaningful Automated Statistical Analysis of Large Computational Clusters_](papers/2005/SAND2005-4558.pdf)<br>
 J. M. Brandt, A. C. Gentile, Y. M. Marzouk, and P. P. Pébay<br>
 SAND Report 2005-4558, Sandia National Laboratories, July 2005.
 
-###2004
-<i>Detection of System Abnormalities Through Behavioral Analysis of ASC Codes</i><br>
+
+### 2004
+_Detection of System Abnormalities Through Behavioral Analysis of ASC Codes_<br>
 J. M. Brandt and A. C. Gentile<br>
-[http://acm.supercomputing.org/sc2004 SC|04] Exhibit, Pittsburgh, PA, November 2004.<br>
+[SC|04](http://acm.supercomputing.org/sc2004) Exhibit, Pittsburgh, PA, November 2004.<br>
 - Exhibit Demo
 
-###2003
-<i>Distributed Intelligent RAS System for Large Computational Clusters</i><br>
+### 2003
+_Distributed Intelligent RAS System for Large Computational Clusters_<br>
 J. M. Brandt, N. M. Berry, R. A. Yao, B. M. Tsudama, and A. C. Gentile<br>
-[http://acm.supercomputing.org/sc2003 SC|03], Phoenix, AZ November 2003.<br>
+[SC|03](http://acm.supercomputing.org/sc2003), Phoenix, AZ November 2003.<br>
 - Exhibit Demo<br>
 - Conference Poster
 
