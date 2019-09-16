@@ -292,12 +292,12 @@ J. Brandt, K. Devine, and A. Gentile<br>
 
 [_New Systems, New Behaviors, New Patterns: Monitoring Insights from System Standup_](papers/2015/hpcmaspa2015_NewSystems.pdf)<br>
 J. Brandt, A. Gentile, C. Martin, J. Repik, and N. Taerat<br>
-[Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2015/) at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](http://www.cluster2015.org/) Chicago, IL. Sept 2015.
+[Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2015/) at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](https://www.mcs.anl.gov/ieeecluster2015/) Chicago, IL. Sept 2015.
 
 
 _Extending LDMS  to Enable Performance Monitoring in Multi-Core Applications_<br>
 S. Feldman, D. Zhang, D. Dechev, and J. Brandt<br>
-[Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA) ](https://sites.google.com/site/hpcmaspa2015/) at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](http://www.cluster2015.org/) Chicago, IL. Sept 2015.<br>
+[Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA) ](https://sites.google.com/site/hpcmaspa2015/) at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](https://www.mcs.anl.gov/ieeecluster2015/) Chicago, IL. Sept 2015.<br>
 
 
 [_Toward Rapid Understanding of Production HPC Applications and Systems_](papers/2015/15_CLUSTER.pdf)<br>
