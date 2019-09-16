@@ -433,7 +433,7 @@ _Understanding Large Scale HPC Systems Through Scalable Monitoring and Analysis_
 
 _Computing Contingency Statistics in Parallel: Design Trade-Offs and Limiting Cases_<br>
 P. Pébay, D. Thompson, and J. Bennett<br>
-[IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](http://www.cluster2010.org/), Heraklion, Greece. September 2010.
+[IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](https://ieeexplore.ieee.org/xpl/conhome/5599992/proceeding), Heraklion, Greece. September 2010.
 
 
 _A Framework for Graph-Based Synthesis, Analysis, and Visualization of HPC Cluster Job Data_<br>
@@ -453,7 +453,7 @@ Sandia Report SAND2010-4289, Sandia National Laboratories, June 2010.
 
 [_Quantifying Effectiveness of Failure Prediction and Response in HPC Systems: Methodology and Example_](papers/2010/OVIS-FTXS10.pdf)<br> 
 J. Brandt, F. Chen, V. De Sapio, A. Gentile, J. Mayo, P. Pébay, D. Roe, D. Thompson, and M. Wong<br>
-[1st Int'l Workshop on Fault-Tolerance for HPC at Extreme Scale (FTXS) ](http://institute.lanl.gov/resilience/workshops/ftxs2010/)
+[1st Int'l Workshop on Fault-Tolerance for HPC at Extreme Scale (FTXS) ](https://sites.google.com/site/ftxsworkshop/home/ftxs-2010)
 at the [40th Annual IEEE/IFIP Int'l. Conf. on Dependable Systems and Networks (DSN)](http://www.dsn.org) Chicago, IL. June 2010.
 
 
