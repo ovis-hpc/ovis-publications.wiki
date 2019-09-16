@@ -77,6 +77,10 @@ Bill Kramer, Greg Bauer, Brett Bode, Mike Showerman, Jeremy Enos, Aaron Saxton, 
 at [Exascale Computing Project Annual Meeting 2019](https://ecpannualmeeting.com), Jan 2019. <br>
 and [HMDSA Project Website](https://hmdsa.github.io/hmdsa/)
 
+[_Two Weeks In The Life of Skybridge_](papers/2019/SAND2019-4915.pd) 
+SLURM and LDMS metrics and metadata.<br>
+B. Allan<br>
+Sandia National Laboratories SAND 2019-4915, April 2019. 
 
 ### 2018 
 
