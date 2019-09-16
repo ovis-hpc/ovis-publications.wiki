@@ -18,30 +18,28 @@ OVIS has been used for investigation of network congestion evolution in large-sc
 
 Additional features in development include association of application phases and performance in conjunction with system state data.
 
-<!--
-[[Image:Screenshot.png||thumb|500px|OVIS 3.2 screenshot]]
+<!--[[Image:Screenshot.png||thumb|500px|OVIS 3.2 screenshot]]-->
 
-OVIS includes 2 and 3D visual displays of deterministic information about state variables
+<!-- OVIS includes 2 and 3D visual displays of deterministic information about state variables
 (e.g., temperature, CPU Utilization, fan speed), user-generated derived variables
 (e.g., aggregated memory errors over the life span of a job), and their aggregate statistics.
 Visual consideration of the cluster as a compartive ensemble, rather than singleton nodes,
 is a convenient and useful method for tuning cluster set-up and determining the effects
-of real-time changes in the cluster configuration and its environment.
+of real-time changes in the cluster configuration and its environment. -->
 
-[[Image:WebScreenshot.png||thumb|450px|OVIS WebGUI screenshot]]
+<!-- [[Image:WebScreenshot.png||thumb|450px|OVIS WebGUI screenshot]] -->
 
-OVIS includes a variety of statistical tools to dynamically infer models for the
+<!-- OVIS includes a variety of statistical tools to dynamically infer models for the
 normal behavior of a system and to determine bounds on the probability of values evinced
 in the system. OVIS stores data in distributed database to provide scalability and fault
-tolerance. Statistical analyses are then performed in a distributed parallel fashion.
+tolerance. Statistical analyses are then performed in a distributed parallel fashion.-->
 
-OVIS includes prototype capabilties for job log searching that can be used to search
+<!-- OVIS includes prototype capabilties for job log searching that can be used to search
 for events of interest. The OVIS interface has been designed to be highly interactive,
 where, for example, selection of a job of interest automatically populates an analysis
 pane with information relevant to that job, and dropping a job onto the 3D display highlights
-system values on only those components participating in the job.
+system values on only those components participating in the job. -->
 
--->
 
 === Log Message Analysis ===
 <!-- OVIS includes prototype capabilities for log message searching. Additionally, OVIS analyses include the [[Baler_public|Baler]] tool for log message clustering.-->
@@ -60,3 +58,4 @@ Shaun, a cluster supporting collaboration in HPC data analytics, is coming soon.
 * <font color="green" size="+1">[[Downloads_and_documentation|Download OVIS here -- NEW! Git repository access]] </font> 
 * <font color="green" size="+1">[[Baler_public|Baler home page]] </font> 
 <br><br>
+-->
