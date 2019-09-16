@@ -272,7 +272,6 @@ _Monitoring Large Scale HPC Platforms: Issues, Approaches, and Experiences_<br>
 ### 2015
 <!-- [[Image:randd2015-pic.jpg|right|thumb|150px|LDMS receives [http://www.rd100awards.com/2015-rd-100-award-winners 2015 R&D100 award] (Sandia ceremony)]] -->
 
-
 [_HPC Monitoring, Understanding, and Performance: Where Less is Less_](http://scdoe.info/2015/11/09/jim-brandt-sandia/) -- _Featured Presentation at DOE Booth_ &#x1F539; <br>
 J. Brandt<br>
 at [IEEE/ACM Int'l. Conf. for High Performance Storage, Networking, and Analysis (SC15)](http://scdoe.info/booth-schedule/) Austin, TX. Nov 2015.
