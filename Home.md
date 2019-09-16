@@ -565,7 +565,7 @@ J. M. Brandt, A. C. Gentile, P. P. Pébay and M. H. Wong<br>
 SAND Report 2006-7939, Sandia National Laboratories, December 2006.
 
 
-_OVIS: A Tool for Intelligent, Real-time Monitoring of Computational Clusters__<br>
+_OVIS: A Tool for Intelligent, Real-time Monitoring of Computational Clusters_<br>
 J. M. Brandt, A. C. Gentile, J. Ortega, P. P. Pébay, D. C. Thompson, and M. H. Wong<br>
 [SC|06](http://sc06.supercomputing.org) Tampa, FL, November 2006. <br>
 - Exhibit Presentation and Demo
