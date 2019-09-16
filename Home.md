@@ -367,12 +367,12 @@ _Large Scale HPC Monitoring_<br>
 
 [_High Fidelity Data Collection and Transport Service Applied to the Cray XE6/XK6_](https://cug.org/proceedings/cug2013_proceedings/includes/files/pap167.pdf)<br>
 J. Brandt, T. Tucker, A. Gentile, D. Thompson, V. Kuhns, and J. Repik <br>
-[Cray User's Group (CUG)]](https://ssl.linklings.net/conferences/cug/cug2013_program/views/at_a_glance.html), Napa Valley, CA. May 2013.
+[Cray User's Group (CUG)](https://ssl.linklings.net/conferences/cug/cug2013_program/views/at_a_glance.html), Napa Valley, CA. May 2013.
 
 
 ### 2012
 [_Filtering Log Data: Finding Needles in the Haystack_](http://www.cs.iit.edu/~zlan/publications/DSN12.pdf)<br> 
-L. Yu, Z. Zheng, [Z. Lan])(http://www.cs.iit.edu/~zlan/), T. Jones, J. Brandt, and A. Gentile<br>
+L. Yu, Z. Zheng, [Z. Lan](http://www.cs.iit.edu/~zlan/), T. Jones, J. Brandt, and A. Gentile<br>
 [42nd Annual IEEE/IFIP Int'l. Conf. on Dependable Systems and Networks (DSN)](http://2012.dsn.org), Boston, MA June 2012.
 
 
@@ -399,11 +399,11 @@ J. Brandt, F. Chen, A. Gentile, [http://www2.latech.edu/~box/ C. Leangsuksun], J
 at [Euro-Par 2011](http://europar2011.bordeaux.inria.fr/), Bordeaux, France. August 2011.
 
 
-<i>[http://www.springerlink.com/index/N716482669332271.pdf Baler: Deterministic, lossless log message clustering tool]</i><br>
-N. Taerat, J. Brandt, A. Gentile, M. Wong, and [http://www2.latech.edu/~box/ C. Leangsuksun]<br>
+[_Baler: Deterministic, lossless log message clustering tool_](http://www.springerlink.com/index/N716482669332271.pdf)<br> 
+N. Taerat, J. Brandt, A. Gentile, M. Wong, and [C. Leangsuksun](http://www2.latech.edu/~box/)<br> 
 In: Computer Science - Research and Development<br>
 Volume 26, Numbers 3-4, 285-295, DOI: 10.1007/s00450-011-0155-3<br>
-[http://www.supercomp.de/isc11/ Int'l. Supercomputing Conference (ISC)]. Hamburg, Germany. June 2011.<br>
+[Int'l. Supercomputing Conference (ISC)](http://www.supercomp.de/isc11/). Hamburg, Germany. June 2011.
 
 
 ###2010
