@@ -85,8 +85,8 @@ J. Brandt <br>
 SC18, Nov 2018. 
 
 
-[_Monitoring Large-Scale HPC Systems: Extracting and Presenting Meaningful System and Application Insights_](https://sites.google.com/site/monitoringlargescalehpcsystems/) -- BoF Session Organizer &#x1F539; <br>
-[SC18](https://sc18.supercomputing.org/presentation/?id=bof219&sess=sess452), Nov 2018]. 
+[_Monitoring Large-Scale HPC Systems: Extracting and Presenting Meaningful System and Application Insights_](https://sites.google.com/site/monitoringlargescalehpcsystems/) -- _BoF Session Organizer_ &#x1F539; <br>
+[SC18](https://sc18.supercomputing.org/presentation/?id=bof219&sess=sess452), Nov 2018. 
 
 
 _An Efficient Latch-free Database Index Based on Multi-dimensional Lists_<br>
@@ -143,7 +143,7 @@ S. Leak, A. Greiner, A. Gentile, and J. Brandt<br>
 [Cray Users Group (CUG)](https://cug.org/CUG2018), Stockholm, Sweden. May 2018.
 
 
-_Automated Analysis and Effective Feedback -- BOF Session Organizer_ &#x1F539; <br>
+_Automated Analysis and Effective Feedback_ -- _BOF Session Organizer_ &#x1F539; <br>
 M. Showerman, J. Brandt, and A. Gentile<br>
 [Cray Users Group (CUG)](https://cug.org/CUG2018), May 2018.
 
@@ -169,7 +169,7 @@ S. Jha, J. Brandt, A. Gentile, Z. Kalbarczyk, G. Bauer, J. Enos, M. Showerman, L
 [Workshop on Monitoring and Analysis of High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2017) at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](https://cluster17.github.io/), Sept 2017. 
 
 
-[_Diagnosing Performance Variations in HPC Applications Using Machine Learning_](papers/2017/ISC_SNL_BU_MachineLearning.pdf) _-- [Gauss Award Winner](http://isc-hpc.com/awards.html) &#x1F539; <br>
+[_Diagnosing Performance Variations in HPC Applications Using Machine Learning_](papers/2017/ISC_SNL_BU_MachineLearning.pdf) -- [_Gauss Award Winner_](http://isc-hpc.com/awards.html) &#x1F539; <br>
 O. Tuncer, E. Ates, Y. Zhang, A. Turk, J. Brandt, V. J. Leung, M. Egele, and A. K. Coskun<br>
 [ISC High Performance 2017 (ISC)](http://isc-hpc.com/isc-2017.html), Jun 2017.
 
@@ -189,14 +189,14 @@ A. DeConinck, H. Nam, D. Morton, A. Bonnie, C. Lueninghoener (LANL), J. Brandt, 
 [Cray Users Group (CUG)](https://cug.org/CUG2017), May 2017.
 
 
-_Holistic Systems Monitoring and Analysis -- BOF Session Organizer_ &#x1F539; <br>
+_Holistic Systems Monitoring and Analysis -- _BOF Session Organizer_ &#x1F539; <br>
 M. Showerman, J. Brandt, and A. Gentile<br>
 [Cray Users Group (CUG)](https://cug.org/CUG2017), May 2017.<br>
 
 
 _Contention and Congestion: Challenges and Approaches to Understanding Application Impact_<br>
 A. Gentile, J. Brandt, A. Agelastos, and J. Lamb, K. Ruggirello, and J. Stevenson <br>
-_Minisymposium on Understanding Performance Variability due to Application-Data Center Interaction_ <!-- (http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=61301) (http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=61302)--> -- Minisymposium Organizer &#x1F539; <br>
+[_Minisymposium on Understanding Performance Variability due to Application-Data Center Interaction_](http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=61301) <!--(http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=61302)--> -- Minisymposium Organizer &#x1F539; <br>
 at the [SIAM Conf. on Computational Science and Engineering (CSE 17)](http://www.siam.org/meetings/cse17/), Feb 2017.<br>
 
 
@@ -220,7 +220,7 @@ _Holistic Measurement Driven Resilience_<br>
 <!--[http://www.sciencedirect.com/science/article/pii/S0167819116300394 -->
 [_Continuous Whole-System Monitoring Toward Rapid Understanding of Production HPC Applications and Systems_](http://dx.doi.org/10.1016/j.parco.2016.05.009)<br>
 A. Agelastos, B. Allan, J. Brandt, A. Gentile, S. Lefantzi, S. Monk, J. Ogden, M. Rajan, and J. Stevenson<br>
-[Parallel Computing]](http://www.journals.elsevier.com/parallel-computing) (2016), Elsevier B. V., http://dx.doi.org/10.1016/j.parco.2016.05.009<br>
+[Parallel Computing](http://www.journals.elsevier.com/parallel-computing) (2016), Elsevier B. V., http://dx.doi.org/10.1016/j.parco.2016.05.009<br>
 
 
 [_Large-Scale Persistent Numerical Data Source Monitoring System Experiences_](papers/2016/16_HPCMASPA_Experiences.pdf)<br>
@@ -231,7 +231,7 @@ at [IEEE Int'l. Parallel and Distributed Processing Symposium (IPDPS)](http://ww
 
 _Design and Implementation of a Scalable HPC Monitoring System_<br>
 S. Sanchez, A. Bonnie, G. Van Heule, C. Robinson, A. DeConinck, K. Kelly, Q. Snead, and J. Brandt<br>
-[Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2016/] <br>
+[Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2016/) <br>
 at [IEEE Int'l. Parallel and Distributed Processing Symposium (IPDPS)](http://www.ipdps.org/)  Chicago, IL. May 2016.
 
 
@@ -245,7 +245,7 @@ G. H. Bauer, J. Brandt, A. Gentile, A. Kot, and M. Showerman<br>
 [Cray Users Group (CUG)](https://cug.org/CUG2016), May 2016.
 
 
-[Design and Implementation of a Scalable HPC Monitoring System for Trinity]](https://ssl.linklings.net/conferences/cug/cug2016_program/views/includes/files/pap126s2-file1.pdf)<br>
+[Design and Implementation of a Scalable HPC Monitoring System for Trinity](https://ssl.linklings.net/conferences/cug/cug2016_program/views/includes/files/pap126s2-file1.pdf)<br>
 A. DeConinck, A. Bonnie, K. Kelly, S. Sanchez, C. Martin, and M. Mason (LANL),  J. Brandt, A. Gentile, B. Allan, and A. Agelastos (SNL), M. Davis and M. Berry (Cray)<br>
 [Cray Users Group (CUG)](https://cug.org/CUG2016), May 2016.
 
@@ -257,8 +257,8 @@ M. Showerman, J. Brandt, and A. Gentile<br>
 
 _Smart HPC Centers: Data, Analysis, Feedback, and Response_<br>
 J. Brandt, A. Gentile, C. Martin, B. Allan, and K. Devine<br>
-[_Minisymposium on Improving Performance, Throughput, and Efficiency of HPC Centers through Full System Data Analytics_] (http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=22167) <!--[http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=22168]--> _-- Minisymposium Organizer_ &#x1F539; <br>
-at the [SIAM Conf. on Parallel Processing for Scientific Computing (PP 16)](http://www.siam.org/meetings/pp16/), Paris, France. Apr 2016.
+[_Minisymposium on Improving Performance, Throughput, and Efficiency of HPC Centers through Full System Data Analytics_](http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=22167) <!--[http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=22168]--> _-- Minisymposium Organizer_ &#x1F539; <br>
+at the [SIAM Conf. on Parallel Processing for Scientific Computing (PP16)](http://www.siam.org/meetings/pp16/), Paris, France. Apr 2016.
 
 
 _Monitoring High Speed Network Fabrics: Experiences and Needs_<br>
@@ -269,9 +269,7 @@ at [Open Fabrics Alliance Workshop](https://www.openfabrics.org/index.php/2016-o
 _Monitoring Large Scale HPC Platforms: Issues, Approaches, and Experiences_<br>
 [Univ. of Central Florida](http://www.cecs.ucf.edu), Jan 2016.
 
-###2015
-
-
+### 2015
 [[Image:randd2015-pic.jpg|right|thumb|150px|LDMS receives [http://www.rd100awards.com/2015-rd-100-award-winners 2015 R&D100 award] (Sandia ceremony)]]
 
 
