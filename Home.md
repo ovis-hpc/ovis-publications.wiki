@@ -336,7 +336,7 @@ A. Agelastos, B. Allan, J. Brandt, P. Cassella, J. Enos, J. Fullop, A. Gentile, 
 [IEEE/ACM Int'l. Conf. for High Performance Storage, Networking, and Analysis (SC14)](http://sc14.supercomputing.org), New Orleans, LA. Nov 2014.
 
 
-[Demonstrating Improved Application Performance Using Dynamic Monitoring and Task Mapping](/papers/2014/Hpcmaspa2014_raamp.pdf)<br>
+[Demonstrating Improved Application Performance Using Dynamic Monitoring and Task Mapping](papers/2014/Hpcmaspa2014_raamp.pdf)<br>
 J. Brandt, K. Devine, A. Gentile, and K. Pedretti<br>
 [1st Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA) ](https://sites.google.com/site/hpcmaspa2014/)
 at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](http://www.cluster2014.org/), Madrid, Spain. Sept 2014.
