@@ -424,7 +424,7 @@ SAND 2010-7109, Sandia National Laboratories, Oct 2010.
 
 
 [_Understanding Large Scale HPC Systems Through Scalable Monitoring and Analysis_](http://www.cs.nmsu.edu/wp/category/colloquia/)<br> 
-[New Mexico State University](http://www.cs.nmsu.edu/wp/ New Mexico State University]) NM. October 2010.
+[New Mexico State University](http://www.cs.nmsu.edu/wp/), NM. October 2010.
 
 
 _Understanding Large Scale HPC Systems Through Scalable Monitoring and Analysis_ -- _Invited Presentation_ &#x1F539; <br>	
