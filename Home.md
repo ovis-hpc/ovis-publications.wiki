@@ -394,7 +394,7 @@ SAND2011-6301. Sandia National Laboratories. September 2011.
 
 
 [_Framework for Enabling System Understanding_](papers/2011/OVIS-Resilience11.pdf)<br>
-J. Brandt, F. Chen, A. Gentile, [http://www2.latech.edu/~box/ C. Leangsuksun], J. Mayo, P. Pebay, D. Roe, N. Taerat, D. Thompson, and  M. Wong<br>
+J. Brandt, F. Chen, A. Gentile, [C. Leangsuksun](http://www2.latech.edu/~box/), J. Mayo, P. Pebay, D. Roe, N. Taerat, D. Thompson, and  M. Wong<br>
 [4th Workshop on Resiliency (Resilience) in High Performance Computing](http://xcr.cenit.latech.edu/resilience2011/) 
 at [Euro-Par 2011](http://europar2011.bordeaux.inria.fr/), Bordeaux, France. August 2011.
 
@@ -406,50 +406,52 @@ Volume 26, Numbers 3-4, 285-295, DOI: 10.1007/s00450-011-0155-3<br>
 [Int'l. Supercomputing Conference (ISC)](http://www.supercomp.de/isc11/). Hamburg, Germany. June 2011.
 
 
-###2010
-<i>OVIS</i>, <i>Lightweight Data Metric Service (LDMS)</i>, and <i>Log File Analysis</i><br>
-[http://sc10.supercomputing.org SC|10] New Orleans, LA, November 2010. <br>
+### 2010
+_OVIS_, _Lightweight Data Metric Service (LDMS)_, and _Log File Analysis_<br>
+[SC|10](http://sc10.supercomputing.org) New Orleans, LA, Nov 2010. <br>
 - Exhibit ASC Booth Demos<br>
-- Exhibit ASC Booth talk: <i>OVIS 3: Scalable Data Collection and Analysis for Large Scale HPC System Understanding</i><br>
+- Exhibit ASC Booth talk: _OVIS 3: Scalable Data Collection and Analysis for Large Scale HPC System Understanding_<br>
 
 
-<i>Scalable HPC Monitoring and Analysis for Understanding and Automated Response</i> -- Invited Presentation &#x1F539; <br>
-[http://www.csm.ornl.gov/srt/conferences/ResilienceSummit/2010/ HPC Resilience Summit 2010: Workshop on Resilience for Exascale HPC]<br>
-at the Los Alamos Computer Science Symposium, Santa Fe, NM. October 2010.<br>
+_Scalable HPC Monitoring and Analysis for Understanding and Automated Response_ -- _Invited Presentation_ &#x1F539; <br>
+[HPC Resilience Summit 2010: Workshop on Resilience for Exascale HPC](http://www.csm.ornl.gov/srt/conferences/ResilienceSummit/2010/) 
+at the Los Alamos Computer Science Symposium, Santa Fe, NM. Oct 2010.<br>
 
 
-<i>OVIS 3.2 User's Guide</i> (<i>NB: Deprecated</i>) <br>
+_OVIS 3.2 User's Guide_ (_NB: Deprecated_) <br>
 J. Brandt, A. Gentile, C. Houf, J. Mayo, P. Pebay, D. Roe, D. Thompson, and M. Wong<br>
-SAND 2010-7109, Sandia National Laboratories, October 2010.
+SAND 2010-7109, Sandia National Laboratories, Oct 2010.
 
 
-<i>[http://www.cs.nmsu.edu/wp/category/colloquia/ Understanding Large Scale HPC Systems Through Scalable Monitoring and Analysis]</i><br>	
-[http://www.cs.nmsu.edu/wp/ New Mexico State University], NM. October 2010.<br>
+[_Understanding Large Scale HPC Systems Through Scalable Monitoring and Analysis_](http://www.cs.nmsu.edu/wp/category/colloquia/)<br> 
+[New Mexico State University](http://www.cs.nmsu.edu/wp/ New Mexico State University]) NM. October 2010.
 
 
-<i>Understanding Large Scale HPC Systems Through Scalable Monitoring and Analysis</I> -- Invited Presentation &#x1F539; <br>	
-[http://www.egi.eu/EGITF2010/ European Grid Initiative (EGI) Technical Forum 2010] Amsterdam, Netherlands. September 2010.<br>
+_Understanding Large Scale HPC Systems Through Scalable Monitoring and Analysis_ -- _Invited Presentation_ &#x1F539; <br>	
+[European Grid Initiative (EGI) Technical Forum 2010](http://www.egi.eu/EGITF2010/), Amsterdam, Netherlands. September 2010.
 
 
-<i>Computing Contingency Statistics in Parallel: Design Trade-Offs and Limiting Cases</i><br>
+_Computing Contingency Statistics in Parallel: Design Trade-Offs and Limiting Cases_<br>
 P. Pébay, D. Thompson, and J. Bennett<br>
-[http://www.cluster2010.org/ IEEE Int'l. Conf. on Cluster Computing (CLUSTER)] Heraklion, Greece. September 2010.
+[IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](http://www.cluster2010.org/), Heraklion, Greece. September 2010.
 
 
-<i>A Framework for Graph-Based Synthesis, Analysis, and Visualization of HPC Cluster Job Data</i><br>
+_A Framework for Graph-Based Synthesis, Analysis, and Visualization of HPC Cluster Job Data_<br>
 J. Brandt, V. De Sapio, A. Gentile, P. Kegelmeyer, J. Mayo, P. Pebay, D. Roe, D. Thompson, and M. Wong<br>
 SAND2010-2400, Sandia National Laboratories, August 2010.
 
 
-<i>The OVIS analysis architecture</i> (<i>NB: Deprecated</i>)<br>
+_The OVIS analysis architecture_ (_NB: Deprecated_)<br>
 J. M. Brandt, V. De Sapio, A. C. Gentile, J. Mayo, P. Pébay, D. Roe, D. Thompson, and M. H. Wong<br>
 Sandia Report SAND2010-5107, Sandia National Laboratories, July 2010.
 
 
-<i>The Python command line interface to the OVIS analysis functionality</i> (<i>NB: Deprecated</i>)<br>
+_The Python command line interface to the OVIS analysis functionality_ (_NB: Deprecated_)<br>
 J. M. Brandt, A. C. Gentile, J. Mayo, P. Pébay, D. Thompson, and M. H. Wong<br>
 Sandia Report SAND2010-4289, Sandia National Laboratories, June 2010.
 
+
+HERE...
 
 <i>[[Media:OVIS-FTXS10.pdf| Quantifying Effectiveness of Failure Prediction and Response in HPC Systems: Methodology and Example]]</i><br>
 J. Brandt, F. Chen, V. De Sapio, A. Gentile, J. Mayo, P. Pébay, D. Roe, D. Thompson, and M. Wong<br>
