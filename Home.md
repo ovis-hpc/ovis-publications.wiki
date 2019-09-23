@@ -49,6 +49,11 @@ _Proxy or Imposter? A Method and Case Study to Determine the Answer_<br>
 O. Aaziz, J. Cook, C. Vaughan, and D. Richards<br>
 [Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2019) at [IEEE Int'l Conference on Cluster Computing (CLUSTER)](https://clustercomp.org/2019), Sep 2019.
 
+_Standardized Environment for Monitoring Heterogeneous Architectures_<br>
+C. Brown, B. Schwaller, N. Gauntt, B. Allan and K. Davis<br>
+[Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2019) at [IEEE Int'l Conference on Cluster Computing (CLUSTER)](https://clustercomp.org/2019), Sep 2019.
+
+
 
 _A Study of Network Congestion in Two Supercomputing High-Speed Interconnects_<br>
 S. Jha, A. Patke, J. Brandt, A. Gentile, M. Showerman, E. Roman, Z. Kalbarczyk, and R. Iyer<br>
