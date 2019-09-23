@@ -45,7 +45,7 @@ at [The 17th USENIX Symposium on Networked Systems Design and Implementation (NS
 _Enabling Machine Learning-based HPC Performance Diagnostics in Production Environments -- Panel Organizer_ &#x1F539; <br>
 SC19, Fri 11/22 8:30 AM Nov 2019
 
-_Proxy or Imposter? A Method and Case Study to Determine the Answer<br>
+_Proxy or Imposter? A Method and Case Study to Determine the Answer_<br>
 O. Aaziz, J. Cook, C. Vaughan, and D. Richards<br>
 [Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2019) at [IEEE Int'l Conference on Cluster Computing (CLUSTER)](https://clustercomp.org/2019), Sep 2019.
 
