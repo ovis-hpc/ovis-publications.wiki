@@ -10,11 +10,15 @@ A. Agelastos, B. Allan, J. Brandt, P. Cassella, J. Enos, J. Fullop, A. Gentile, 
 <!-- (Acceptance rate < 21% (82/394)) -->
 
 
+<!--
 [_LDMS Version 3 Tutorial_](tutorials/v3/LDMSV3Tutorial_SAND20175153.pdf "LDMS Version 3 Tutorial")
  _and_ [_Demo Material_](tutorials/v3/LDMSV3_DemoMaterial.tar "Demo Material") -- _Coming soon -- LDMS V4 Tutorial!_
 <br>
 J. Brandt, T. Tucker, A. Gentile, N. Naksinehaboon, and N. Taerat<br>
 Sandia National Laboratories, SAND2017-5153 O, May 2017. <br>
+-->
+
+Coming Soon -- LDMS v4 Tutorials from LDMSCON2019!
 
 **For an overview of Baler and its application, see:**
 
@@ -43,6 +47,8 @@ at [The 17th USENIX Symposium on Networked Systems Design and Implementation (NS
 
 ### 2019
 _Enabling Machine Learning-based HPC Performance Diagnostics in Production Environments -- Panel Organizer_ &#x1F539; <br>
+Organizers: M. Showerman, J. Greenseid, A. Gentile, and J. Brandt<br>
+Panelists: W. T. Kramer (NCSA), R. Gerber (NERSC), N. Brown (EPCC), and A. Saxton (NCSA)<br>
 SC19, Fri 11/22 8:30 AM Nov 2019
 
 _Proxy or Imposter? A Method and Case Study to Determine the Answer_<br>
