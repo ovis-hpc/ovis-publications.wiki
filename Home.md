@@ -51,6 +51,14 @@ Organizers: M. Showerman, J. Greenseid, A. Gentile, and J. Brandt<br>
 Panelists: W. T. Kramer (NCSA), R. Gerber (NERSC), N. Brown (EPCC), and A. Saxton (NCSA)<br>
 SC19, Fri 11/22 8:30 AM Nov 2019
 
+_Holistic Measurement Driven System Assessment (HMDSA)_ -- poster<br>
+S. Jha, M. Showerman, A. Saxton, J. Enos, G. Bauer, Z. Kalbarczyk, A. Gentile, J. Brandt, R. Iyer, and W. T. Kramer<br>
+SC19, Nov 2019. 
+
+_A Machine Learning Approach to Understanding HPC Application Performance Variation_ -- poster<br>
+B. Aksar, B. Schwaller, O. Aaziz, E. Ates, J. Brandt, A. K. Coskun, M. Egele, and V. Leung<br>
+SC19, Nov 2019.
+
 _Proxy or Imposter? A Method and Case Study to Determine the Answer_<br>
 O. Aaziz, J. Cook, C. Vaughan, and D. Richards<br>
 [Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2019) at [IEEE Int'l Conference on Cluster Computing (CLUSTER)](https://clustercomp.org/2019), Sep 2019.
