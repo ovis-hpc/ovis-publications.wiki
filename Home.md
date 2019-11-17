@@ -46,7 +46,7 @@ S. Jha, A. Gentile, J. Brandt, A. Patke, B. Lim, G. Bauer, M. Showerman, L. Kapl
 at [The 17th USENIX Symposium on Networked Systems Design and Implementation (NSDI)](https://www.usenix.org/conference/nsdi20). Feb 2020. 
 
 ### 2019
-_Enabling Machine Learning-based HPC Performance Diagnostics in Production Environments -- Panel Organizer_ &#x1F539; <br>
+_Enabling Machine Learning-based HPC Performance Diagnostics in Production Environments -- Panel Organizer_ &#x1F538; <br>
 Organizers: M. Showerman, J. Greenseid, A. Gentile, and J. Brandt<br>
 Panelists: W. T. Kramer (NCSA), R. Gerber (NERSC), N. Brown (EPCC), and A. Saxton (NCSA)<br>
 SC19, Fri 11/22 8:30 AM Nov 2019
@@ -91,7 +91,7 @@ at [Cray User Group (CUG) 2019](https://cug.org/cug-2019/). May 2019.
 
 _Extracting Actionable System-Application Performance Factors_<br>
 J. Brandt, A. Gentile, and J. Cook<br>
-_Minisymposium on Modeling Resource Utilization and Contention in HPC System-Application Interactions -- Minisymposium Organizer_ &#x1F539;<br>
+_Minisymposium on Modeling Resource Utilization and Contention in HPC System-Application Interactions -- Minisymposium Organizer_ &#x1F538;<br>
 at the [SIAM Conf. on Computational Science and Engineering (CSE 19)](http://www.siam.org/meetings/cse19/), Feb-Mar 2019.
 
 
@@ -107,12 +107,12 @@ Sandia National Laboratories SAND 2019-4915, April 2019.
 
 ### 2018 
 
-_Platform Independent Run Time HPC Monitoring, Analysis, and Feedback at Any-Scale -- Featured Presentation at DOE Booth_ &#x1F539; <br>
+_Platform Independent Run Time HPC Monitoring, Analysis, and Feedback at Any-Scale -- Featured Presentation at DOE Booth_ &#x1F538; <br>
 J. Brandt <br>
 SC18, Nov 2018. 
 
 
-[_Monitoring Large-Scale HPC Systems: Extracting and Presenting Meaningful System and Application Insights_](https://sites.google.com/site/monitoringlargescalehpcsystems/) -- _BoF Session Organizer_ &#x1F539; <br>
+[_Monitoring Large-Scale HPC Systems: Extracting and Presenting Meaningful System and Application Insights_](https://sites.google.com/site/monitoringlargescalehpcsystems/) -- _BoF Session Organizer_ &#x1F538; <br>
 [SC18](https://sc18.supercomputing.org/presentation/?id=bof219&sess=sess452), Nov 2018. 
 
 
@@ -131,7 +131,7 @@ O. Aaziz, J.M. Cook, J. Cook, T. Juedeman, D. Richards, and C. Vaughan<br>
 [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](https://cluster2018.github.io), Sep 2018. 
 
 
-[_Large-Scale System Monitoring Experiences and Recommendations_](papers/2018/HPCMASPA_Large-Scale_Monitoring_Experiences_Recommendations.pdf) -- _Invited Peer-Reviewed Submission_ &#x1F539; <br>
+[_Large-Scale System Monitoring Experiences and Recommendations_](papers/2018/HPCMASPA_Large-Scale_Monitoring_Experiences_Recommendations.pdf) -- _Invited Peer-Reviewed Submission_ &#x1F538; <br>
 V. Ahlgren, S. Andersson, J. Brandt, N. P. Cardo, S. Chunduri, J. Enos, P. Fields, A. Gentile, R. Gerber, M. Gienger, J. Greenseid, A. Greiner, B. Hadri, Y. (Helen) He, D. Hoppe, U. Kaila, K. Kelly, M. Klein, A. Kristiansen, S. Leak, M. Mason, K. Pedretti, J-G. Piccinali, J. Repik, J. Rogers, S. Salminen, M. Showerman, C. Whitney, and J. Williams (Authors representing ALCF, CSC, CSCS, HLRS, KAUST, LANL, NCSA, NERSC, ORNL, SNL, and Cray)<br>
 [Workshop on Monitoring and Analysis of High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2018) at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](https://cluster2018.github.io/), Sep 2018. 
 
@@ -146,7 +146,7 @@ O. Aaziz, J. Cook, and M. Tanash<br>
 [Workshop on Monitoring and Analysis of High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2018) at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](https://cluster18.github.io/), Sep 2018. <br>
 
 
-_Taxonomist: Application Detection through Rich Monitoring Data -- Best Artifact Award_ &#x1F539;<br>
+_Taxonomist: Application Detection through Rich Monitoring Data -- Best Artifact Award_ &#x1F538;<br>
 E. Ates, O. Tuncer, A. Turk, V. J. Leung, J. Brandt, M. Egele and A. K. Coskun<br>
 [24th Int'l European Conference on Parallel and Distributed Computing (Euro-Par)](https://europar2018.org), Turin, Italy, Aug 2018.<br>
 [Artifact](https://doi.org/10.6084/m9.figshare.6384248)
@@ -170,7 +170,7 @@ S. Leak, A. Greiner, A. Gentile, and J. Brandt<br>
 [Cray Users Group (CUG)](https://cug.org/CUG2018), Stockholm, Sweden. May 2018.
 
 
-_Automated Analysis and Effective Feedback_ -- _BOF Session Organizer_ &#x1F539; <br>
+_Automated Analysis and Effective Feedback_ -- _BOF Session Organizer_ &#x1F538; <br>
 M. Showerman, J. Brandt, and A. Gentile<br>
 [Cray Users Group (CUG)](https://cug.org/CUG2018), May 2018.
 
@@ -187,7 +187,7 @@ Programming Models and CoDesign Meeting, Albuquerque, NM. Feb 2018.
 
 ### 2017
 
-[_Systems Monitoring Data in Action_](https://sites.google.com/site/monitoringlargescalehpcsystems/special-events/sc17-bof) -- BoF Session Organizer &#x1F539; <br>
+[_Systems Monitoring Data in Action_](https://sites.google.com/site/monitoringlargescalehpcsystems/special-events/sc17-bof) -- BoF Session Organizer &#x1F538; <br>
 SC17, 12:15pm-1:15 pm Thurs Nov 16 2017.
 
 
@@ -196,7 +196,7 @@ S. Jha, J. Brandt, A. Gentile, Z. Kalbarczyk, G. Bauer, J. Enos, M. Showerman, L
 [Workshop on Monitoring and Analysis of High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2017) at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](https://cluster17.github.io/), Sept 2017. 
 
 
-[_Diagnosing Performance Variations in HPC Applications Using Machine Learning_](papers/2017/ISC_SNL_BU_MachineLearning.pdf) -- [_Gauss Award Winner_](http://isc-hpc.com/awards.html) &#x1F539; <br>
+[_Diagnosing Performance Variations in HPC Applications Using Machine Learning_](papers/2017/ISC_SNL_BU_MachineLearning.pdf) -- [_Gauss Award Winner_](http://isc-hpc.com/awards.html) &#x1F538; <br>
 O. Tuncer, E. Ates, Y. Zhang, A. Turk, J. Brandt, V. J. Leung, M. Egele, and A. K. Coskun<br>
 [ISC High Performance 2017 (ISC)](http://isc-hpc.com/isc-2017.html), Jun 2017.
 
@@ -216,23 +216,23 @@ A. DeConinck, H. Nam, D. Morton, A. Bonnie, C. Lueninghoener (LANL), J. Brandt, 
 [Cray Users Group (CUG)](https://cug.org/CUG2017), May 2017.
 
 
-_Holistic Systems Monitoring and Analysis_ -- _BOF Session Organizer_ &#x1F539; <br>
+_Holistic Systems Monitoring and Analysis_ -- _BOF Session Organizer_ &#x1F538; <br>
 M. Showerman, J. Brandt, and A. Gentile<br>
 [Cray Users Group (CUG)](https://cug.org/CUG2017), May 2017.<br>
 
 
 _Contention and Congestion: Challenges and Approaches to Understanding Application Impact_<br>
 A. Gentile, J. Brandt, A. Agelastos, and J. Lamb, K. Ruggirello, and J. Stevenson <br>
-[_Minisymposium on Understanding Performance Variability due to Application-Data Center Interaction_](http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=61301) <!--(http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=61302)--> -- Minisymposium Organizer &#x1F539; <br>
+[_Minisymposium on Understanding Performance Variability due to Application-Data Center Interaction_](http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=61301) <!--(http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=61302)--> -- Minisymposium Organizer &#x1F538; <br>
 at the [SIAM Conf. on Computational Science and Engineering (CSE 17)](http://www.siam.org/meetings/cse17/), Feb 2017.<br>
 
 
 ### 2016
-[_Data Analytics Support for HPC System Management_](http://sc16.supercomputing.org/presentation/?id=pan110&sess=sess187) -- _Panelist_ &#x1F539; <br>
+[_Data Analytics Support for HPC System Management_](http://sc16.supercomputing.org/presentation/?id=pan110&sess=sess187) -- _Panelist_ &#x1F538; <br>
 SC16, Fri 18th Nov 2016 10:30-noon.
 
 
-[_Monitoring Large Scale HPC Systems: Understanding, Diagnosis and Attribution of Performance Variation and Issues_](https://sites.google.com/site/monitoringlargescalehpcsystems/special-events/sc16-bof) -- _BoF Session Organizer_ &#x1F539; <br>
+[_Monitoring Large Scale HPC Systems: Understanding, Diagnosis and Attribution of Performance Variation and Issues_](https://sites.google.com/site/monitoringlargescalehpcsystems/special-events/sc16-bof) -- _BoF Session Organizer_ &#x1F538; <br>
 SC16, 5:15pm-7pm Wed Nov 16 2016.
 
 
@@ -277,14 +277,14 @@ A. DeConinck, A. Bonnie, K. Kelly, S. Sanchez, C. Martin, and M. Mason (LANL),  
 [Cray Users Group (CUG)](https://cug.org/CUG2016), May 2016.
 
 
-[Addressing the Challenges of "Systems Monitoring" Data Flows](https://cug.org/proceedings/cug2016_proceedings/includes/files/bof112.pdf) _-- BOF Session Organizer_ &#x1F539; <br>
+[Addressing the Challenges of "Systems Monitoring" Data Flows](https://cug.org/proceedings/cug2016_proceedings/includes/files/bof112.pdf) _-- BOF Session Organizer_ &#x1F538; <br>
 M. Showerman, J. Brandt, and A. Gentile<br>
 [Cray Users Group (CUG)](https://cug.org/CUG2016) , May 2016.
 
 
 _Smart HPC Centers: Data, Analysis, Feedback, and Response_<br>
 J. Brandt, A. Gentile, C. Martin, B. Allan, and K. Devine<br>
-[_Minisymposium on Improving Performance, Throughput, and Efficiency of HPC Centers through Full System Data Analytics_](http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=22167) <!--[http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=22168]--> _-- Minisymposium Organizer_ &#x1F539; <br>
+[_Minisymposium on Improving Performance, Throughput, and Efficiency of HPC Centers through Full System Data Analytics_](http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=22167) <!--[http://meetings.siam.org/sess/dsp_programsess.cfm?SESSIONCODE=22168]--> _-- Minisymposium Organizer_ &#x1F538; <br>
 at the [SIAM Conf. on Parallel Processing for Scientific Computing (PP16)](http://www.siam.org/meetings/pp16/), Paris, France. Apr 2016.
 
 
@@ -299,7 +299,7 @@ _Monitoring Large Scale HPC Platforms: Issues, Approaches, and Experiences_<br>
 ### 2015
 <!-- [[Image:randd2015-pic.jpg|right|thumb|150px|LDMS receives [http://www.rd100awards.com/2015-rd-100-award-winners 2015 R&D100 award] (Sandia ceremony)]] -->
 
-[_HPC Monitoring, Understanding, and Performance: Where Less is Less_](http://scdoe.info/2015/11/09/jim-brandt-sandia/) -- _Featured Presentation at DOE Booth_ &#x1F539; <br>
+[_HPC Monitoring, Understanding, and Performance: Where Less is Less_](http://scdoe.info/2015/11/09/jim-brandt-sandia/) -- _Featured Presentation at DOE Booth_ &#x1F538; <br>
 J. Brandt<br>
 at [IEEE/ACM Int'l. Conf. for High Performance Storage, Networking, and Analysis (SC15)](http://scdoe.info/booth-schedule/) Austin, TX. Nov 2015.
 
@@ -307,7 +307,7 @@ at [IEEE/ACM Int'l. Conf. for High Performance Storage, Networking, and Analysis
 [_LDMS Demo_](http://scdoe.info/booth-schedule/) at DOE Booth SC15 Nov 2015.
 
 
-[_Monitoring Large-Scale HPC Systems: Data Analytics and Insights_](https://sites.google.com/site/monitoringlargescalehpcsystems/special-events/sc15-bof) - _BOF Session Organizer_ &#x1F539; <br>
+[_Monitoring Large-Scale HPC Systems: Data Analytics and Insights_](https://sites.google.com/site/monitoringlargescalehpcsystems/special-events/sc15-bof) - _BOF Session Organizer_ &#x1F538; <br>
 at [IEEE/ACM Int'l. Conf. for High Performance Storage, Networking, and Analysis (SC15)](http://sc15.supercomputing.org) Austin, TX. Nov 2015.
 
 
@@ -331,7 +331,7 @@ A. Agelastos, B. Allan, J. Brandt, A. Gentile, S. Lefantzi, S. Monk, J. Ogden, M
 [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](http://www.mcs.anl.gov/ieeecluster2015/), Chicago, IL. Sept 2015.
 
 
-[_Enabling Advanced Operational Analysis Through Multi-Subsystem Data Integration on Trinity_](papers/2015/CUG_2015_ACES.pdf) -- _Best Paper Finalist_ &#x1F539; <br>
+[_Enabling Advanced Operational Analysis Through Multi-Subsystem Data Integration on Trinity_](papers/2015/CUG_2015_ACES.pdf) -- _Best Paper Finalist_ &#x1F538; <br>
 J. Brandt, D. DeBonis, A. Gentile, J. Lujan, C. Martin, D. Martinez, S. Olivier, K. Pedretti, N. Taerat, and R. Velarde<br>
 [Cray User's Group (CUG)](https://cug.org/CUG2015), Chicago, IL. April 2015.
 
@@ -358,7 +358,7 @@ A. Agelastos, B. Allan, J. Brandt, P. Cassella, J. Enos, J. Fullop, A. Gentile, 
 <!-- (Acceptance rate < 21% (82/394)) -->
 
 
-[_Monitoring Large-Scale HPC Systems: Issues and Approaches_](https://sites.google.com/site/monitoringlargescalehpcsystems/special-events/sc14-bof) -- _BOF Session Organizer_ &#x1F539; <br>
+[_Monitoring Large-Scale HPC Systems: Issues and Approaches_](https://sites.google.com/site/monitoringlargescalehpcsystems/special-events/sc14-bof) -- _BOF Session Organizer_ &#x1F538; <br>
 [IEEE/ACM Int'l. Conf. for High Performance Storage, Networking, and Analysis (SC14)](http://sc14.supercomputing.org), New Orleans, LA. Nov 2014.
 
 
@@ -380,7 +380,7 @@ Benjamin Allan<br>
 at [ IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](http://www.cluster2014.org/), Madrid, Spain. Sept 2014.
 
 
-_Large Scale System Monitoring and Analysis on Blue Waters Using OVIS_ -- _Best Paper Finalist_ &#x1F539; <br>
+_Large Scale System Monitoring and Analysis on Blue Waters Using OVIS_ -- _Best Paper Finalist_ &#x1F538; <br>
 M. Showerman, J. Enos, J. Fullop ([http://www.ncsa.illinois.edu/ NCSA]), P. Cassella (Cray), N. Naksinehaboon, N. Taerat, T. Tucker (OGC), J. Brandt, A. Gentile, and B. Allan (SNL)<br>
 [Cray User's Group (CUG)](https://ssl.linklings.net/conferences/cug/cug2014_program/views/at_a_glance.html), Lugano, Switzerland. May 2014. 
 
@@ -411,7 +411,7 @@ SAND2012-1750. Sandia National Laboratories. March 2012.<br>
 _OVIS_, _Lightweight Data Metric Service (LDMS)_, and _Log File Analysis_<br>
 [SC|11](http://sc11.supercomputing.org) Seattle, WA, November 2011. <br>
 - Exhibit ASC Booth 803 -- Demos & talk<br>
-- OVIS at [ Petascale Systems Management BOF](http://sc11.supercomputing.org/schedule/event_detail.php?evid=bof195) -- _Panelist_ &#x1F539; 
+- OVIS at [ Petascale Systems Management BOF](http://sc11.supercomputing.org/schedule/event_detail.php?evid=bof195) -- _Panelist_ &#x1F538; 
 
 
 _Develop Feedback System for Intelligent Dynamic Resource Allocation to Improve Application Performance_<br>
@@ -439,7 +439,7 @@ _OVIS_, _Lightweight Data Metric Service (LDMS)_, and _Log File Analysis_<br>
 - Exhibit ASC Booth talk: _OVIS 3: Scalable Data Collection and Analysis for Large Scale HPC System Understanding_<br>
 
 
-_Scalable HPC Monitoring and Analysis for Understanding and Automated Response_ -- _Invited Presentation_ &#x1F539; <br>
+_Scalable HPC Monitoring and Analysis for Understanding and Automated Response_ -- _Invited Presentation_ &#x1F538; <br>
 [HPC Resilience Summit 2010: Workshop on Resilience for Exascale HPC](http://www.csm.ornl.gov/srt/conferences/ResilienceSummit/2010/) 
 at the Los Alamos Computer Science Symposium, Santa Fe, NM. Oct 2010.<br>
 
@@ -453,7 +453,7 @@ SAND 2010-7109, Sandia National Laboratories, Oct 2010.
 [New Mexico State University](http://www.cs.nmsu.edu/wp/), NM. October 2010.
 
 
-_Understanding Large Scale HPC Systems Through Scalable Monitoring and Analysis_ -- _Invited Presentation_ &#x1F539; <br>	
+_Understanding Large Scale HPC Systems Through Scalable Monitoring and Analysis_ -- _Invited Presentation_ &#x1F538; <br>	
 [European Grid Initiative (EGI) Technical Forum 2010](http://www.egi.eu/EGITF2010/), Amsterdam, Netherlands. September 2010.
 
 
@@ -499,7 +499,7 @@ P. Pebay, J. Brandt, A. Gentile, D. Hale, Y. Marzouk, and D. Thompson<br>
 US Patent Application Serial No. 11/526,283. Filed on Sep. 21 2006. Allowed on Mar. 9, 2010. Issued on July 13, 2010. <br>-->
 
 
-_Scalable Information Fusion for Fault Tolerance in Large-Scale HPC_ -- _Minisymposium Presentation_ &#x1F539; <br>
+_Scalable Information Fusion for Fault Tolerance in Large-Scale HPC_ -- _Minisymposium Presentation_ &#x1F538; <br>
 J. Brandt, F. Chen, V. De Sapio, A. Gentile, J. Mayo, P. Pébay, D. Roe, D. Thompson, and M. Wong<br>
 Minisymposium on Vertically Integrated Fault Tolerance for Large-Scale Scientific Computing<br>
 at the [SIAM Conf. on Parallel Processing and Scientific Computing (PP10)](http://www.siam.org/meetings/pp10/), Seattle, WA. Feb 2010.<br>
@@ -523,7 +523,7 @@ peer-reviewed tutorial on the use of statistics engines
 at the [IEEE VisWeek 2009](http://vis.computer.org/VisWeek2009), Atlantic City, NJ. October 2009.
 
 
-_Data Fusion and Statistical Analysis: Piercing the Darkness of the Black Box_ -- _Invited Presentation_ &#x1F539; <br>
+_Data Fusion and Statistical Analysis: Piercing the Darkness of the Black Box_ -- _Invited Presentation_ &#x1F538; <br>
 J. Brandt, F. Chen, V. De Sapio, A. Gentile, J. Mayo, P. Pébay, D. Roe, D. Thompson, and M. Wong<br>
 [Workshop on Resiliency for Petascale HPC](http://www.lanl.gov/conferences/lacss/2009/agenda/workshops.shtml) 
 at the [ Los Alamos Computer Science Symposium (LACSS 2009)](http://www.lanl.gov/conferences/lacss/2009/), Santa Fe, NM. October 2009.
@@ -534,7 +534,7 @@ J. Brandt, A. Gentile, J. Mayo, P. Pébay, D. Roe, D. Thompson, and M. Wong<br>
 [Workshop on Resiliency in High Performance Computing (Resilience)](http://xcr.cenit.latech.edu/resilience2009/)
 at the [18th ACM Int'l. Symposium on High Performance Distributed Computing (HPDC)](http://www.hpdc.org), Munich, Germany. June 2009.
 
-[_Resource Monitoring and Management with OVIS to Enable HPC in Cloud Computing_](papers/2009/OVISCloud.pdf) -- _Best Paper Award_ &#x1F539; <br>
+[_Resource Monitoring and Management with OVIS to Enable HPC in Cloud Computing_](papers/2009/OVISCloud.pdf) -- _Best Paper Award_ &#x1F538; <br>
 J. Brandt, A. Gentile, J. Mayo, P. Pébay, D. Roe, D. Thompson, and M. Wong<br>
 5th Workshop on System Management Techniques, Processes, and Services (SMTPS) - Special Focus on Cloud Computing<br>
 at the [23rd IEEE Int'l. Parallel and Distributed Processing Symposium (IPDPS)](http://www.ipdps.org/), Rome, Italy. May 2009. 
@@ -556,7 +556,7 @@ J. Brandt, B. Debusschere, A. Gentile, J. Mayo, P. Pébay, D. Thompson, and M. W
 - Exhibit Presentation and Demo
 
 
-_Combining System Characterization and Novel Execution Models to Achieve Scalable Robust Computing_ -- _Invited Presentation_ &#x1F539; <br>
+_Combining System Characterization and Novel Execution Models to Achieve Scalable Robust Computing_ -- _Invited Presentation_ &#x1F538; <br>
 H. Adalsteinsson, J. Brandt, B. Debusschere, A. Gentile, J. Mayo, P. Pebay, D. Thompson, and M. Wong<br>
 Workshop on Resiliency for Petascale HPC<br>
 at the [ Los Alamos Computer Science Symposium (LACSS 2008)](http://www.lanl.gov/conferences/lacss/2008/), Santa Fe, NM. October 2008.
