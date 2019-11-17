@@ -18,8 +18,10 @@ J. Brandt, T. Tucker, A. Gentile, N. Naksinehaboon, and N. Taerat<br>
 Sandia National Laboratories, SAND2017-5153 O, May 2017. <br>
 -->
 
-LDMS v4 Tutorials from LDMSCON2019:
-[_LDMS v4: Writing Sampler and Store Plugins_]<br>
+**LDMS v4 Tutorials from LDMSCON2019:**
+
+
+_LDMS v4: Writing Sampler and Store Plugins_<br>
 Sandia National Laboratories, SAND2019-12858 O, Oct 2019. <br>
 
 
@@ -61,6 +63,10 @@ SC19, Nov 2019.
 _A Machine Learning Approach to Understanding HPC Application Performance Variation_ -- poster<br>
 B. Aksar, B. Schwaller, O. Aaziz, E. Ates, J. Brandt, A. K. Coskun, M. Egele, and V. Leung<br>
 SC19, Nov 2019.
+
+_LDMS v4: Writing Sampler and Store Plugins_<br>
+A. Gentile <br>
+Sandia National Laboratories, SAND2019-12858 O, Oct 2019. <br>
 
 _Proxy or Imposter? A Method and Case Study to Determine the Answer_<br>
 O. Aaziz, J. Cook, C. Vaughan, and D. Richards<br>
