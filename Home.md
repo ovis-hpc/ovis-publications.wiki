@@ -18,7 +18,10 @@ J. Brandt, T. Tucker, A. Gentile, N. Naksinehaboon, and N. Taerat<br>
 Sandia National Laboratories, SAND2017-5153 O, May 2017. <br>
 -->
 
-Coming Soon -- LDMS v4 Tutorials from LDMSCON2019!
+LDMS v4 Tutorials from LDMSCON2019:
+[_LDMS v4: Writing Sampler and Store Plugins_]<br>
+Sandia National Laboratories, SAND2019-12858 O, Oct 2019. <br>
+
 
 **For an overview of Baler and its application, see:**
 
