@@ -89,7 +89,7 @@ E. Ates, Y. Zhang, B. Aksar, J. Brandt, V. J. Leung, M. Egele, and A. K. Coskun<
 at [Int'l Conf. on Parallel Processing (ICPP)](https://www.hpcs.cs.tsukuba.ac.jp/icpp2019/). Aug 2019. 
 
 
-_Production Application Performance Data Streaming for System Monitoring_<br>
+[_Production Application Performance Data Streaming for System Monitoring_](https://doi.org/10.1145/3319498 "Production Application Performance Data Streaming for System Monitoring")<br>
 R. Izadpanah, B. Allan, D. Dechev, and J. Brandt<br>
 ACM Transactions on Modeling and Performance Evaluation of Computing Systems (TOMPECS).  Vol 4 Issue 2, Jun 2019 doi:[10.1145/3319498](https://doi.org/10.1145/3319498)
  
