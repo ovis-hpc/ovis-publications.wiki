@@ -64,7 +64,7 @@ _A Machine Learning Approach to Understanding HPC Application Performance Variat
 B. Aksar, B. Schwaller, O. Aaziz, E. Ates, J. Brandt, A. K. Coskun, M. Egele, and V. Leung<br>
 SC19, Nov 2019.
 
-_LDMS v4: Writing Sampler and Store Plugins_<br>
+[_LDMS v4: Writing Sampler and Store Plugins_](https://github.com/ovis-hpc/ovis/wiki/resources/LDMSCON2019/LDMSv4_SamplerStoreTutorials_LDMSCON2019.pdf "LDMS v4: Writing Sampler and Store Plugins")<br>
 A. Gentile <br>
 <a href="https://sites.google.com/view/LDMSCON2019">LDMS User's Group Conference 2019 (LDMSCON2019)</a><br>
 Sandia National Laboratories, SAND2019-12858 O, Oct 2019. <br>
