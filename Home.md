@@ -94,7 +94,7 @@ R. Izadpanah, B. Allan, D. Dechev, and J. Brandt<br>
 ACM Transactions on Modeling and Performance Evaluation of Computing Systems (TOMPECS).  Vol 4 Issue 2, Jun 2019 doi:[10.1145/3319498](https://doi.org/10.1145/3319498)
  
 
-_Exploring New Monitoring and Analysis Capabilities on Cray’s Software Preview System_<br>
+]_Exploring New Monitoring and Analysis Capabilities on Cray’s Software Preview System_](papers/2019/ShastaMon_FINAL.pdf)<br>
 J. Brandt, C. Brown, S. Donoho, A. Gentile, J. Greenseid, W. Kramer, P. Langer, A. Rashid, K. Rehm, and M. Showerman<br>
 at [Cray User Group (CUG) 2019](https://cug.org/cug-2019/). May 2019.
 
