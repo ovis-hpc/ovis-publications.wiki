@@ -79,7 +79,7 @@ C. Brown, B. Schwaller, N. Gauntt, B. Allan and K. Davis<br>
 
 
 
-_A Study of Network Congestion in Two Supercomputing High-Speed Interconnects_<br>
+[_A Study of Network Congestion in Two Supercomputing High-Speed Interconnects_](https://doi.org/10.1109/HOTI.2019.00024 "A Study of Network Congestion in Two Supercomputing High-Speed Interconnects")<br>
 S. Jha, A. Patke, J. Brandt, A. Gentile, M. Showerman, E. Roman, Z. Kalbarczyk, and R. Iyer<br>
 at [26th Symposium on High Performance Interconnects (HOTI)](http://www.hoti.org), Aug 2019.
 
