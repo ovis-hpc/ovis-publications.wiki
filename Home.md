@@ -21,7 +21,7 @@ Sandia National Laboratories, SAND2017-5153 O, May 2017. <br>
 **LDMS v4 Tutorials from <a href="https://sites.google.com/view/LDMSCON2019">LDMSCON2019</a>:**
 
 
-]_LDMS v4: Writing Sampler and Store Plugins_](https://github.com/ovis-hpc/ovis/wiki/resources/LDMSCON2019/LDMSv4_SamplerStoreTutorials_LDMSCON2019.pdf "LDMS v4: Writing Sampler and Store Plugins")<br>
+[_LDMS v4: Writing Sampler and Store Plugins_](https://github.com/ovis-hpc/ovis/wiki/resources/LDMSCON2019/LDMSv4_SamplerStoreTutorials_LDMSCON2019.pdf "LDMS v4: Writing Sampler and Store Plugins")<br>
 Sandia National Laboratories, SAND2019-12858 O, Oct 2019. <br>
 
 
