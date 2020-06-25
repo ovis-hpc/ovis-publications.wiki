@@ -1,7 +1,7 @@
 
-## Quick Docs 
+# Quick Docs 
 
-**For an overview of the LDMS architecture and data, see:**
+### For an overview of the LDMS architecture and data, see:
 
 
 [_Lightweight Distributed Metric Service: A Scalable Infrastructure for Continuous Monitoring of Large Scale Computing Systems and Applications_](papers/2014/SC14_Final.pdf "Lightweight Distributed Metric Service: A Scalable Infrastructure for Continuous Monitoring of Large Scale Computing Systems and Applications")<br>
@@ -18,14 +18,14 @@ J. Brandt, T. Tucker, A. Gentile, N. Naksinehaboon, and N. Taerat<br>
 Sandia National Laboratories, SAND2017-5153 O, May 2017. <br>
 -->
 
-**LDMS v4 Tutorials from <a href="https://sites.google.com/view/LDMSCON2019">LDMSCON2019</a>:**
+### LDMS v4 Tutorials from <a href="https://sites.google.com/view/LDMSCON2019">LDMSCON2019</a>:
 
 
 [_LDMS v4: Writing Sampler and Store Plugins_](https://github.com/ovis-hpc/ovis/wiki/resources/LDMSCON2019/LDMSv4_SamplerStoreTutorials_LDMSCON2019.pdf "LDMS v4: Writing Sampler and Store Plugins")<br>
 Sandia National Laboratories, SAND2019-12858 O, Oct 2019. <br>
 
 
-**For an overview of Baler and its application, see:**
+### For an overview of Baler and its application, see:
 
 
 [_Baler: Deterministic, lossless log message clustering tool_](http://www.springerlink.com/index/N716482669332271.pdf "Baler: Deterministic, lossless log message clustering tool")<br>
@@ -40,7 +40,7 @@ J. Brandt, A. Gentile, C. Martin, J. Repik, and N. Taerat<br>
 [Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2015/ "Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)") at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](http://www.cluster2015.org/ "IEEE Int'l. Conf. on Cluster Computing (CLUSTER)") Chicago, IL. Sept 2015.
 
 
-## Publications and Presentations 
+# Publications and Presentations 
 
 NOTE: Publications prior to Sept 2011 refer to a different and now deprecated architecture for data collection and transport (i.e., they do _NOT_ use LDMS)
 
