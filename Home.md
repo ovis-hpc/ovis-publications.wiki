@@ -52,7 +52,7 @@ at [The 17th USENIX Symposium on Networked Systems Design and Implementation (NS
 
 _Attributing Performance Variation from Integrated Application and System Data_ -- poster<br>
 O. Aaziz, B. Allan, J. Brandt, J. Cook., K. Devine, J. Elliott, A. Gentile, S. Olivier, K. Pedretti, and T. Tucker<br>
-JOWOG34 Applied Computer Science Meeting, Feb 2020.
+Applied Computer Science Meeting, Feb 2020.
 
 ### 2019
 _Enabling Machine Learning-based HPC Performance Diagnostics in Production Environments_ -- Panel Organizer_ &#x1F538; <br>
