@@ -156,7 +156,7 @@ O. Aaziz, J. Cook, and M. Tanash<br>
 [Workshop on Monitoring and Analysis of High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2018) at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](https://cluster18.github.io/), Sep 2018. <br>
 
 
-[_Taxonomist: Application Detection through Rich Monitoring Data_](https://link.springer.com/chapter/10.1007/978-3-319-96983-1_7 "Taxonomist: Application Detection through Rich Monitoring Data") -- Best Artifact Award_ &#x1F538;<br>
+[_Taxonomist: Application Detection through Rich Monitoring Data_](https://link.springer.com/chapter/10.1007/978-3-319-96983-1_7 "Taxonomist: Application Detection through Rich Monitoring Data") -- Best Artifact Award &#x1F538;<br>
 E. Ates, O. Tuncer, A. Turk, V. J. Leung, J. Brandt, M. Egele and A. K. Coskun<br>
 [24th Int'l European Conference on Parallel and Distributed Computing (Euro-Par)](https://europar2018.org), Turin, Italy, Aug 2018.<br>
 [Artifact](https://doi.org/10.6084/m9.figshare.6384248)
