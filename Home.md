@@ -84,7 +84,7 @@ S. Jha, A. Patke, J. Brandt, A. Gentile, M. Showerman, E. Roman, Z. Kalbarczyk, 
 at [26th Symposium on High Performance Interconnects (HOTI)](http://www.hoti.org), Aug 2019.
 
 
-_HPAS: An HPC Performance Anomaly Suite for Reproducing Performance Variations_<br>
+[_HPAS: An HPC Performance Anomaly Suite for Reproducing Performance Variations_](https://dl.acm.org/doi/pdf/10.1145/3337821.3337907 "HPAS: An HPC Performance Anomaly Suite for Reproducing Performance Variations")<br>
 E. Ates, Y. Zhang, B. Aksar, J. Brandt, V. J. Leung, M. Egele, and A. K. Coskun<br>
 at [Int'l Conf. on Parallel Processing (ICPP)](https://www.hpcs.cs.tsukuba.ac.jp/icpp2019/). Aug 2019. 
 
