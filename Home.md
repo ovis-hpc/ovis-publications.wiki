@@ -162,7 +162,7 @@ E. Ates, O. Tuncer, A. Turk, V. J. Leung, J. Brandt, M. Egele and A. K. Coskun<b
 [Artifact](https://doi.org/10.6084/m9.figshare.6384248)
 
 
-_Integrating Low-latency Analysis into HPC System Monitoring_<br>
+[_Integrating Low-latency Analysis into HPC System Monitoring_](https://doi.org/10.1145/3225058.3225086 "Integrating Low-latency Analysis into HPC System Monitoring")(<br>
 R. Izadpanah, N. Naksinehaboon, J. Brandt, A. Gentile, and D. Dechev<br>
 [47th Int'l Conference on Parallel Processing (ICPP)](http://oaciss.uoregon.edu/icpp18/index.php), Eugene, OR, Aug 2018.
 
