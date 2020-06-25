@@ -391,7 +391,7 @@ at [ IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](http://www.cluster2014.or
 
 
 _Large Scale System Monitoring and Analysis on Blue Waters Using OVIS_ -- _Best Paper Finalist_ &#x1F538; <br>
-M. Showerman, J. Enos, J. Fullop ([http://www.ncsa.illinois.edu/ NCSA]), P. Cassella (Cray), N. Naksinehaboon, N. Taerat, T. Tucker (OGC), J. Brandt, A. Gentile, and B. Allan (SNL)<br>
+M. Showerman, J. Enos, J. Fullop (NCSA), P. Cassella (Cray), N. Naksinehaboon, N. Taerat, T. Tucker (OGC), J. Brandt, A. Gentile, and B. Allan (SNL)<br>
 [Cray User's Group (CUG)](https://ssl.linklings.net/conferences/cug/cug2014_program/views/at_a_glance.html), Lugano, Switzerland. May 2014. 
 
 
