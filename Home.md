@@ -50,8 +50,12 @@ NOTE: Publications prior to Sept 2011 refer to a different and now deprecated ar
 S. Jha, A. Gentile, J. Brandt, A. Patke, B. Lim, G. Bauer, M. Showerman, L. Kaplan, Z. Kalbarczyk, W. Kramer, and R. Iyer<br>
 at [The 17th USENIX Symposium on Networked Systems Design and Implementation (NSDI)](https://www.usenix.org/conference/nsdi20). Feb 2020. 
 
+_Attributing Performance Variation from Integrated Application and System Data_ -- poster<br>
+O. Aaziz, B. Allan, J. Brandt, J. Cook., K. Devine, J. Elliott, A. Gentile, S. Olivier, K. Pedretti, and T. Tucker<br>
+JOWOG34 Applied Computer Science Meeting, Feb 2020.
+
 ### 2019
-_Enabling Machine Learning-based HPC Performance Diagnostics in Production Environments -- Panel Organizer_ &#x1F538; <br>
+_Enabling Machine Learning-based HPC Performance Diagnostics in Production Environments_ -- Panel Organizer_ &#x1F538; <br>
 Organizers: M. Showerman, J. Greenseid, A. Gentile, and J. Brandt<br>
 Panelists: W. T. Kramer (NCSA), R. Gerber (NERSC), N. Brown (EPCC), and A. Saxton (NCSA)<br>
 SC19, Fri 11/22 8:30 AM Nov 2019
