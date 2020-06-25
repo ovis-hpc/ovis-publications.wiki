@@ -69,7 +69,7 @@ A. Gentile <br>
 <a href="https://sites.google.com/view/LDMSCON2019">LDMS User's Group Conference 2019 (LDMSCON2019)</a><br>
 Sandia National Laboratories, SAND2019-12858 O, Oct 2019. <br>
 
-_Proxy or Imposter? A Method and Case Study to Determine the Answer_<br>
+[_Proxy or Imposter? A Method and Case Study to Determine the Answer_](https://doi.org/10.1109/CLUSTER.2019.8891049 "Proxy or Imposter? A Method and Case Study to Determine the Answer")<br>
 O. Aaziz, J. Cook, C. Vaughan, and D. Richards<br>
 [Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/site/hpcmaspa2019) at [IEEE Int'l Conference on Cluster Computing (CLUSTER)](https://clustercomp.org/2019), Sep 2019.
 
