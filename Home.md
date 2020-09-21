@@ -56,7 +56,7 @@ Applied Computer Science Meeting, Feb 2020.
 
 _LDMS Monitoring of EDR InfiniBand Networks_ -- workshop work-in-progress paper<br>
 B. Allan, M. Aguilar, B. Schwaller, S. Langer<br>
-[Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/view/hpcmaspa2020 "Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)") at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](https://clustercomp.org/2020/ "IEEE Int'l. Conf. on Cluster Computing (CLUSTER)") Kobe, Japan, Sept 2020.
+[Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/view/hpcmaspa2020 "Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)") at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](https://clustercomp.org/2020/ "IEEE Int'l. Conf. on Cluster Computing (CLUSTER)") Kobe, Japan, Sept 2020. Also as Sandia Technical Report SAND2020-8534C (paper) and SAND2020-9599C (presentation).
 
 ### 2019
 _Enabling Machine Learning-based HPC Performance Diagnostics in Production Environments_ -- Panel Organizer_ &#x1F538; <br>
@@ -76,6 +76,10 @@ SC19, Nov 2019.
 A. Gentile <br>
 <a href="https://sites.google.com/view/LDMSCON2019">LDMS User's Group Conference 2019 (LDMSCON2019)</a><br>
 Sandia National Laboratories, SAND2019-12858 O, Oct 2019. <br>
+
+[_Figures of merit for production HPC_](https://doi.org/10.2172/1571365 "Figures of merit for production HPC")<br>
+B. Allan<br>
+ Sandia National Laboratories, SAND2019-12564, Oct. 2019.
 
 [_Proxy or Imposter? A Method and Case Study to Determine the Answer_](https://doi.org/10.1109/CLUSTER.2019.8891049 "Proxy or Imposter? A Method and Case Study to Determine the Answer")<br>
 O. Aaziz, J. Cook, C. Vaughan, and D. Richards<br>
