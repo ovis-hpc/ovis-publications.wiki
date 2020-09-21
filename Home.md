@@ -54,6 +54,10 @@ _Attributing Performance Variation from Integrated Application and System Data_ 
 O. Aaziz, B. Allan, J. Brandt, J. Cook., K. Devine, J. Elliott, A. Gentile, S. Olivier, K. Pedretti, and T. Tucker<br>
 Applied Computer Science Meeting, Feb 2020.
 
+_LDMS Monitoring of EDR InfiniBand Networks_ -- workshop work-in-progress paper<br>
+B. Allan, M. Aguilar, B. Schwaller, S. Langer<br>
+[Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/view/hpcmaspa2020 "Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)") at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](https://clustercomp.org/2020/ "IEEE Int'l. Conf. on Cluster Computing (CLUSTER)") Kobe, Japan, Sept 2020.
+
 ### 2019
 _Enabling Machine Learning-based HPC Performance Diagnostics in Production Environments_ -- Panel Organizer_ &#x1F538; <br>
 Organizers: M. Showerman, J. Greenseid, A. Gentile, and J. Brandt<br>
