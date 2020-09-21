@@ -95,6 +95,9 @@ C. Brown, B. Schwaller, N. Gauntt, B. Allan and K. Davis<br>
 S. Jha, A. Patke, J. Brandt, A. Gentile, M. Showerman, E. Roman, Z. Kalbarczyk, and R. Iyer<br>
 at [26th Symposium on High Performance Interconnects (HOTI)](http://www.hoti.org), Aug 2019.
 
+[_Sandia HPC cluster performance monitoring, analysis & visualization_](https://www.osti.gov/servlets/purl/1641829 "Sandia HPC cluster performance monitoring, analysis & visualization")<br>
+B. Allan<br>
+Sandia National Laboratories, SAND2019-10266C, Aug. 2019.
 
 [_HPAS: An HPC Performance Anomaly Suite for Reproducing Performance Variations_](https://dl.acm.org/doi/pdf/10.1145/3337821.3337907 "HPAS: An HPC Performance Anomaly Suite for Reproducing Performance Variations")<br>
 E. Ates, Y. Zhang, B. Aksar, J. Brandt, V. J. Leung, M. Egele, and A. K. Coskun<br>
