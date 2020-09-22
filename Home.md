@@ -42,7 +42,7 @@ J. Brandt, A. Gentile, C. Martin, J. Repik, and N. Taerat<br>
 
 # Publications and Presentations 
 
-NOTE: Publications prior to Sept 2011 refer to a different and now deprecated architecture for data collection and transport (i.e., they do _NOT_ use LDMS)
+NOTE: Publications prior to Sept 2011 refer to a different and now deprecated architecture for data collection and transport (i.e., they do _NOT_ use LDMS). Many publications listed here are also available at [OSTI.GOV](https://www.osti.gov) some months after publication.
 
 
 ### 2020
@@ -54,9 +54,24 @@ _Attributing Performance Variation from Integrated Application and System Data_ 
 O. Aaziz, B. Allan, J. Brandt, J. Cook., K. Devine, J. Elliott, A. Gentile, S. Olivier, K. Pedretti, and T. Tucker<br>
 Applied Computer Science Meeting, Feb 2020.
 
-_LDMS Monitoring of EDR InfiniBand Networks_ -- workshop work-in-progress paper<br>
+_LDMS Monitoring of EDR InfiniBand Networks_ -- workshop work-in-progress paper & presentation<br>
 B. Allan, M. Aguilar, B. Schwaller, S. Langer<br>
 [Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/view/hpcmaspa2020 "Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)") at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](https://clustercomp.org/2020/ "IEEE Int'l. Conf. on Cluster Computing (CLUSTER)") Kobe, Japan, Sept 2020. Also as Sandia Technical Report SAND2020-8534C (paper) and SAND2020-9599C (presentation).
+
+_Inspecting fast commodity RDMA network performance on production systems with LDMS_ -- Workshop presentation<br>
+B. Allan, M. Aguilar, B. Schwaller, S. Langer<br>
+[LDMSCON2020](https://sites.google.com/view/ldmscon2020/home):
+LDMS Users Group Conference 2020, Albuquerque, NM, Aug 2020. Technical report SAND2020-8014C.<br>
+
+_Production LDMS, genders, systemd, and the future_ -- Workshop presentation<br>
+B. Allan<br>
+[LDMSCON2020](https://sites.google.com/view/ldmscon2020/home):
+LDMS Users Group Conference 2020, Albuquerque, NM, Aug 2020. Technical report SAND2020-8015C.<br>
+
+_LDMS packaging: Moving from tribal knowledge to community knowledge_ -- Workshop presentation<br>
+B. Allan<br>
+[LDMSCON2020](https://sites.google.com/view/ldmscon2020/home):
+LDMS Users Group Conference 2020, Albuquerque, NM, Aug 2020. Technical report SAND2020-8013C.<br>
 
 ### 2019
 _Enabling Machine Learning-based HPC Performance Diagnostics in Production Environments_ -- Panel Organizer_ &#x1F538; <br>
