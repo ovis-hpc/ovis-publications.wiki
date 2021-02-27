@@ -19,10 +19,10 @@ Sandia National Laboratories, SAND2017-5153 O, May 2017. <br>
 -->
 
 ### LDMS v4 Tutorials from <a href="https://sites.google.com/view/LDMSCON2020">LDMSCON2020</a>:
-
+All tutorials are available at: <a href="https://sites.google.com/view/ldmscon2020/tutorials/tutorial-slides">LDMSCON2020 Tutorials</a>  
 
 _LDMS v4: Writing Sampler and Store Plugins_ <br>
-To obtain goto: <a href="https://sites.google.com/view/ldmscon2020/tutorials/tutorial-slides">LDMSCON2020 Tutorials</a>  and select: LDMSv4_SamplerStoreTutorials_LDMSCON2020.pdf <br>
+Available at <a href="https://sites.google.com/view/ldmscon2020/tutorials/tutorial-slides">LDMSCON2020 Tutorials</a> select: LDMSv4_SamplerStoreTutorials_LDMSCON2020.pdf <br>
 Sandia National Laboratories, SAND2020-8001 C, 2020. <br>
 
 
