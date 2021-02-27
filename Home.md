@@ -18,11 +18,11 @@ J. Brandt, T. Tucker, A. Gentile, N. Naksinehaboon, and N. Taerat<br>
 Sandia National Laboratories, SAND2017-5153 O, May 2017. <br>
 -->
 
-### LDMS v4 Tutorials from <a href="https://sites.google.com/view/LDMSCON2019">LDMSCON2019</a>:
+### LDMS v4 Tutorials from <a href="https://sites.google.com/view/LDMSCON2020">LDMSCON2020</a>:
 
 
-[_LDMS v4: Writing Sampler and Store Plugins_](https://github.com/ovis-hpc/ovis/wiki/resources/LDMSCON2019/LDMSv4_SamplerStoreTutorials_LDMSCON2019.pdf "LDMS v4: Writing Sampler and Store Plugins")<br>
-Sandia National Laboratories, SAND2019-12858 O, Oct 2019. <br>
+[_LDMS v4: Writing Sampler and Store Plugins_] See <a href="https://sites.google.com/view/ldmscon2020/tutorials/tutorial-slides"> Select: LDMSv4_SamplerStoreTutorials_LDMSCON2020.pdf <br>
+Sandia National Laboratories, SAND2020-8001 C, 2020. <br>
 
 
 ### For an overview of Baler and its application, see:
