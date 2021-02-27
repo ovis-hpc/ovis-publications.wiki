@@ -21,6 +21,8 @@
  * [2005](https://github.com/ovis-hpc/ovis-publications/wiki#2005)
  * [2004](https://github.com/ovis-hpc/ovis-publications/wiki#2004)
  * [2003](https://github.com/ovis-hpc/ovis-publications/wiki#2003)
+### LDMSCON Tutorials
+ * [2020](https://sites.google.com/view/ldmscon2020/tutorials/tutorial-slides)
 ### Dataset Releases
  * [2019](https://github.com/ovis-hpc/ovis-publications/wiki#2019-1)
  * [2016](https://github.com/ovis-hpc/ovis-publications/wiki#2016-1)
