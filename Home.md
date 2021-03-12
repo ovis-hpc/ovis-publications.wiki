@@ -47,13 +47,7 @@ NOTE: Publications prior to Sept 2011 refer to a different and now deprecated ar
 
 
 ### 2020
-[_Measuring Congestion in High-Performance Datacenter Networks_](https://www.usenix.org/conference/nsdi20/presentation/jha "Measuring Congestion in High-Performance Datacenter Networks")<br>
-S. Jha, A. Gentile, J. Brandt, A. Patke, B. Lim, G. Bauer, M. Showerman, L. Kaplan, Z. Kalbarczyk, W. Kramer, and R. Iyer<br>
-at [The 17th USENIX Symposium on Networked Systems Design and Implementation (NSDI)](https://www.usenix.org/conference/nsdi20). Feb 2020. 
 
-_Attributing Performance Variation from Integrated Application and System Data_ -- poster<br>
-O. Aaziz, B. Allan, J. Brandt, J. Cook., K. Devine, J. Elliott, A. Gentile, S. Olivier, K. Pedretti, and T. Tucker<br>
-Applied Computer Science Meeting, Feb 2020.
 
 _LDMS Monitoring of EDR InfiniBand Networks_ -- workshop work-in-progress paper & presentation<br>
 B. Allan, M. Aguilar, B. Schwaller, S. Langer<br>
@@ -73,6 +67,14 @@ _LDMS packaging: Moving from tribal knowledge to community knowledge_ -- Worksho
 B. Allan<br>
 [LDMSCON2020](https://sites.google.com/view/ldmscon2020/home):
 LDMS Users Group Conference 2020, Albuquerque, NM, Aug 2020. Technical report SAND2020-8013C.<br>
+
+[_Measuring Congestion in High-Performance Datacenter Networks_](https://www.usenix.org/conference/nsdi20/presentation/jha "Measuring Congestion in High-Performance Datacenter Networks")<br>
+S. Jha, A. Gentile, J. Brandt, A. Patke, B. Lim, G. Bauer, M. Showerman, L. Kaplan, Z. Kalbarczyk, W. Kramer, and R. Iyer<br>
+at [The 17th USENIX Symposium on Networked Systems Design and Implementation (NSDI)](https://www.usenix.org/conference/nsdi20). Feb 2020. 
+
+_Attributing Performance Variation from Integrated Application and System Data_ -- poster<br>
+O. Aaziz, B. Allan, J. Brandt, J. Cook., K. Devine, J. Elliott, A. Gentile, S. Olivier, K. Pedretti, and T. Tucker<br>
+Applied Computer Science Meeting, Feb 2020.
 
 ### 2019
 _Enabling Machine Learning-based HPC Performance Diagnostics in Production Environments_ -- Panel Organizer_ &#x1F538; <br>
