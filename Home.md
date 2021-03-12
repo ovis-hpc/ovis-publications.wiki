@@ -48,7 +48,7 @@ NOTE: Publications prior to Sept 2011 refer to a different and now deprecated ar
 
 ### 2020
 
--HPC System Data Pipeline to Enable Meaningful Insights through Analytic-Driven Visualizations_<br>
+_HPC System Data Pipeline to Enable Meaningful Insights through Analytic-Driven Visualizations_<br>
 B. Schwaller, N. Tucker, T. Tucker, B. Allan, J. Brandt. <br>
 [Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)](https://sites.google.com/view/hpcmaspa2020 "Workshop on Monitoring and Analysis for High Performance Computing Systems Plus Applications (HPCMASPA)") at [IEEE Int'l. Conf. on Cluster Computing (CLUSTER)](https://clustercomp.org/2020/ "IEEE Int'l. Conf. on Cluster Computing (CLUSTER)") Kobe, Japan, Sept 2020.
 
