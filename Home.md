@@ -46,9 +46,9 @@ J. Brandt, A. Gentile, C. Martin, J. Repik, and N. Taerat<br>
 NOTE: Publications prior to Sept 2011 refer to a different and now deprecated architecture for data collection and transport (i.e., they do _NOT_ use LDMS). Many publications listed here are also available at [OSTI.GOV](https://www.osti.gov) some months after publication.
 
 ### 2021
-_Enabling System and Application Data Fusion_ <br>
+[_Enabling System and Application Data Fusion_](https://www.youtube.com/watch?v=EmsYILnwDys) <br>
 Presented by A. Gentile <br>
-[2021 ECP Annual Meeting Center and Application Monitoring WG](https://www.youtube.com/watch?v=EmsYILnwDys). Apr 2021.
+2021 ECP Annual Meeting Center and Application Monitoring WG. Apr 2021.
 
 ### 2020
 
