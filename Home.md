@@ -49,7 +49,7 @@ NOTE: Publications prior to Sept 2011 refer to a different and now deprecated ar
 
 _Integrating Systems Operations into CoDesign_-- Keynote_ &#x1F538; <br>
 Presented by A. Gentile <br>
-2nd Int'l Workshop on Monitoring and Operational Data Analytics (MODA21). Jul 2021.
+[2nd Int'l Workshop on Monitoring and Operational Data Analytics (MODA21)](https://moda21.sciencesconf.org/). Jul 2021.
 
 _Delay Sensitivity-Driven Congestion Mitigation for HPC Systems_<br>
 A. Patke, S. Jha, H. Qui, J. Brandt, A. Gentile, J. Greenseid, A. Kalbarczyk, and R. Iyer<br>
