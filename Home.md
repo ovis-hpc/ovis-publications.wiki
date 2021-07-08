@@ -46,6 +46,11 @@ J. Brandt, A. Gentile, C. Martin, J. Repik, and N. Taerat<br>
 NOTE: Publications prior to Sept 2011 refer to a different and now deprecated architecture for data collection and transport (i.e., they do _NOT_ use LDMS). Many publications listed here are also available at [OSTI.GOV](https://www.osti.gov) some months after publication.
 
 ### 2021
+
+_Integrating Systems Operations into CoDesign_<br>
+Presented by A. Gentile <br>
+2nd Int'l Workshop on Monitoring and Operational Data Analytics (MODA21). Jul 2021.
+
 _Delay Sensitivity-Driven Congestion Mitigation for HPC Systems_<br>
 A. Patke, S. Jha, H. Qui, J. Brandt, A. Gentile, J. Greenseid, A. Kalbarczyk, and R. Iyer<br>
 ACM Int'l Conference on Supercomputing (ICS2021). Jun 2021.
