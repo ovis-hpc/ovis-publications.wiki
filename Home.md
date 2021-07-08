@@ -47,7 +47,7 @@ NOTE: Publications prior to Sept 2011 refer to a different and now deprecated ar
 
 ### 2021
 
-_Integrating Systems Operations into CoDesign_<br>
+_Integrating Systems Operations into CoDesign_-- Keynote Speaker_ &#x1F538<br>
 Presented by A. Gentile <br>
 2nd Int'l Workshop on Monitoring and Operational Data Analytics (MODA21). Jul 2021.
 
